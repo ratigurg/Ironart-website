@@ -19,9 +19,11 @@ const STR = readJSON('data/strings.json');
 const meta = readJSON('data/image-meta.json');
 const site = readJSON('data/site.json');
 
-// Google Analytics 4: page views + clicks on the phone and WhatsApp links (click_call / click_whatsapp)
+// Google Analytics 4: page views + clicks on the phone and WhatsApp links (click_call / click_whatsapp).
+// Owner's devices: open any page once with ?me to stop counting that browser (?me=off to undo).
 const gaHead = () => site.gaId ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${site.gaId}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.gaId}');
+<script>try{var q=new URLSearchParams(location.search).get('me');if(q==='off')localStorage.removeItem('ia_me');else if(q!==null)localStorage.setItem('ia_me','1');if(localStorage.getItem('ia_me'))window['ga-disable-${site.gaId}']=true;}catch(e){}
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${site.gaId}');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');
 var n=h.indexOf('tel:')===0?'click_call':h.indexOf('wa.me/')>-1?'click_whatsapp':null;if(n)gtag('event',n,{link_url:h,page_path:location.pathname});},true);</script>
 ` : '';
