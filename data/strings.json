@@ -198,7 +198,34 @@
   "lbOpen": "გადიდება",
   "lbClose": "დახურვა",
   "lbPrev": "წინა",
-  "lbNext": "შემდეგი"
+  "lbNext": "შემდეგი",
+  "faqH": "ხშირი კითხვები",
+  "faq": [
+   [
+    "რა ღირს ჭიშკარი, მოაჯირი ან კიბე?",
+    "ფასი დამოკიდებულია ზომაზე, დიზაინსა და ლითონის სისქეზე, ამიტომ ზუსტ ფასს დეტალების დაზუსტების შემდეგ ვასახელებთ. WhatsApp-ზე გამოგზავნეთ ფოტო, ესკიზი და სავარაუდო ზომები, და წინასწარ შეფასებას მალე მიიღებთ."
+   ],
+   [
+    "რამდენ ხანში მზადდება?",
+    "ჩვეულებრივ 2–3 კვირაში შეკვეთიდან, სამუშაო გრაფიკის მიხედვით. ზუსტ ვადას დიზაინის შეთანხმებისას გეტყვით."
+   ],
+   [
+    "არის თუ არა გარანტია?",
+    "დიახ, ლითონის კონსტრუქციაზე 1 წლის გარანტიას ვაძლევთ."
+   ],
+   [
+    "ვინ აკეთებს აზომვას და მონტაჟს?",
+    "ყველა ეტაპს ერთი ოსტატი უძღვება: ადგილზე აზომვა, პროექტი, დამზადება სახელოსნოში და მონტაჟი. 25 წლის გამოცდილებით."
+   ],
+   [
+    "შეიძლება დამზადებამდე ვნახო, როგორ გამოიყურება?",
+    "დიახ. ნაკეთობას 3D-ში ვაპროექტებთ, საჭიროებისას სივრცეს ვასკანერებთ, და ზომებსა და ფორმას დამზადებამდე ზუსტად ხედავთ."
+   ],
+   [
+    "კარზე ხის ან MDF-ის მოპირკეთებასაც აკეთებთ?",
+    "არა, ჩვენ ვამზადებთ ლითონის ნაწილს. ხის ან MDF-ის მოპირკეთებას ცალკე სპეციალისტი აკეთებს."
+   ]
+  ]
  },
  "en": {
   "nav": [
@@ -399,6 +426,33 @@
   "lbOpen": "enlarge",
   "lbClose": "Close",
   "lbPrev": "Previous",
-  "lbNext": "Next"
+  "lbNext": "Next",
+  "faqH": "Common questions",
+  "faq": [
+   [
+    "How much does a gate, railing or staircase cost?",
+    "The price depends on size, design and steel thickness, so we quote once the details are clear. Send a photo or sketch and rough dimensions on WhatsApp and you will get an estimate quickly."
+   ],
+   [
+    "How long does it take?",
+    "Usually 2–3 weeks from the order, depending on our schedule. We confirm the exact time when the design is agreed."
+   ],
+   [
+    "Is there a warranty?",
+    "Yes, a 1-year warranty on the metal construction."
+   ],
+   [
+    "Who measures and installs?",
+    "One craftsman handles every stage: measuring on site, design, fabrication in the workshop and installation, with 25 years of experience."
+   ],
+   [
+    "Can I see what it will look like before it is made?",
+    "Yes. We design every piece in 3D, scan the space when needed, and you see the exact shape and dimensions before fabrication."
+   ],
+   [
+    "Do you also do wood or MDF cladding on doors?",
+    "No, we make the metal part. Wood or MDF cladding is done separately by another specialist."
+   ]
+  ]
  }
 }

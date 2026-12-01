@@ -24,7 +24,21 @@
     "slug_ka": "moajireebi",
     "slug_en": "railings",
     "intro_ka": "ვამზადებთ შიდა და გარე მოაჯირებს: მარტივი ვერტიკალური ბალუსტრებით ან ხელით მოხრილი ორნამენტული ხაზებით.",
-    "intro_en": "We make interior and exterior railings, from simple vertical balusters to hand-bent ornamental lines. Curved railings are an everyday job in our workshop."
+    "intro_en": "We make interior and exterior railings, from simple vertical balusters to hand-bent ornamental lines. Curved railings are an everyday job in our workshop.",
+  "about_h_ka": "მოაჯირები შეკვეთით, თბილისში",
+  "about_h_en": "Railings made to order in Tbilisi",
+  "about_ka": [
+   "ვამზადებთ ლითონის მოაჯირებს კიბეებისთვის, აივნებისა და ტერასებისთვის, შენობის შიგნით და გარეთ: ვერტიკალური ბალუსტრებით, ჰორიზონტალური ზოლებით, მინასთან კომბინაციაში ან ხელით მოხრილი ორნამენტით.",
+   "განსაკუთრებით გვიყვარს რთული ფორმები: ხვეული და სპირალური კიბეების მოაჯირები, რომლებიც ზუსტად კიბის მრუდს მიჰყვება. ამისთვის კიბეს ადგილზე ვზომავთ, საჭიროებისას ვასკანერებთ და მოაჯირს 3D-ში ვაპროექტებთ, ასე რომ, საბოლოო ფორმას დამზადებამდე ხედავთ.",
+   "ყველა ეტაპს ერთი ოსტატი უძღვება, 25 წლის გამოცდილებით: აზომვა, პროექტი, დამზადება და მონტაჟი. მზა ნაკეთობას ანტიკოროზიული გრუნტით ვფარავთ და ხარისხიანი ანკერებით ვამაგრებთ. ჩვეულებრივი ვადა 2–3 კვირაა, ლითონის კონსტრუქციაზე გარანტია 1 წელი.",
+   "ფასის გასაგებად WhatsApp-ზე გამოგზავნეთ კიბის ან აივნის ფოტო და სავარაუდო ზომები."
+  ],
+  "about_en": [
+   "We make steel railings for staircases, balconies and terraces, indoors and outdoors: vertical balusters, horizontal bars, combined with glass, or hand-bent ornamental lines.",
+   "Difficult shapes are our speciality: railings for curved and spiral staircases that follow the exact line of the stair. We measure the stair on site, scan it when needed and design the railing in 3D, so you see the final shape before it is made.",
+   "One craftsman with 25 years of experience handles every stage: measuring, design, fabrication and installation. Finished work is primed against corrosion and fixed with quality anchors. Usual lead time is 2–3 weeks, with a 1-year warranty on the metal construction.",
+   "For a price, send a photo of the stair or balcony and rough dimensions on WhatsApp."
+  ]
   },
   {
     "id": "forging",

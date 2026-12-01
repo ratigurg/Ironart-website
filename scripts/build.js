@@ -274,6 +274,7 @@ function buildHome(lang) {
     HERO_TABS: heroTabs,
     HERO_COUNT: `01 / ${pad(hero.length)}`,
     D3_STRIP: d3Strip,
+    FAQ: faqHtml(s.faq),
     SVC_SRC: svc[0].src,
     SVC_ALT: esc(svc[0].alt),
     SVC_D: esc(svc[0].desc),
@@ -285,10 +286,17 @@ function buildHome(lang) {
   ld.description = s.ldDesc;
   const headExtra = `<link rel="preload" as="image" href="${hero[0].src}" type="image/webp">\n<script type="module" src="${root}assets/model-viewer.min.js"></script>\n`;
   const scriptData = `<script>window.IA=${jsonForScript({ hero, d3: d3.map(d => ({ src: d.full + '.webp', alt: d.alt })), svc })};</script>\n`;
-  write(dir, page({ lang, dir, altDirs, title: s.homeTitle, description: s.homeDesc, main, headExtra, scriptData, og: { ...ogOf(HERO_FILES[0], lang), alt: s.hero[0] }, ld: [ld], bodyClass: 'home' }));
+  write(dir, page({ lang, dir, altDirs, title: s.homeTitle, description: s.homeDesc, main, headExtra, scriptData, og: { ...ogOf(HERO_FILES[0], lang), alt: s.hero[0] }, ld: [ld, faqLd(s.faq)], bodyClass: 'home' }));
 }
 
-function listingMain(lang, dir, { h1, intro, activeId, list, trail }) {
+// FAQ: native <details> list on the home page + FAQPage structured data
+const faqHtml = faq => `<div class="faqlist">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
+const faqLd = faq => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+
+// optional longer text under a category's photos (data/categories.json about_h_*/about_*)
+const aboutHtml = about => about ? `<section class="catabout"><h2 class="h2">${esc(about.h)}</h2>${about.p.map(t => `<p>${esc(t)}</p>`).join('')}</section>` : '';
+
+function listingMain(lang, dir, { h1, intro, activeId, list, trail, about }) {
   const s = STR[lang];
   return `${crumbs(lang, dir, trail)}
   <section class="gallery inner">
@@ -299,6 +307,7 @@ function listingMain(lang, dir, { h1, intro, activeId, list, trail }) {
     ${filters(lang, dir, activeId)}
     ${grid(lang, dir, list)}
   </section>
+${aboutHtml(about)}
 ${ctaSection(lang)}`;
 }
 
@@ -330,7 +339,8 @@ function buildCategory(lang, c) {
   const altDirs = { ka: dirs.cat('ka', c), en: dirs.cat('en', c) };
   const intro = lang === 'ka' ? c.intro_ka : c.intro_en;
   const trail = [[s.crumbHome, dirs.home(lang)], [s.crumbWork, dirs.work(lang)], [catName(lang, c), dir]];
-  const main = listingMain(lang, dir, { h1: catName(lang, c), intro, activeId: c.id, list: byCat[c.id], trail });
+  const about = c.about_ka ? { h: lang === 'ka' ? c.about_h_ka : c.about_h_en, p: lang === 'ka' ? c.about_ka : c.about_en } : null;
+  const main = listingMain(lang, dir, { h1: catName(lang, c), intro, activeId: c.id, list: byCat[c.id], trail, about });
   const brand = s.brand;
   write(dir, page({ lang, dir, altDirs, title: `${catName(lang, c)} | ${brand}`, description: trunc(intro), main,
     og: ogOf(byCat[c.id][0], lang), ld: [collectionLd(lang, dir, catName(lang, c), trunc(intro), byCat[c.id]), crumbLd(trail)] }));
