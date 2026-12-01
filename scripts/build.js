@@ -291,7 +291,7 @@ function buildHome(lang) {
 
 // FAQ: native <details> list on the home page + FAQPage structured data
 const faqHtml = faq => `<div class="faqlist">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
-const faqLd = faq => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+const faqLd = faq => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 
 // optional longer text under a category's photos (data/categories.json about_h_*/about_*)
 const aboutHtml = about => about ? `<section class="catabout"><h2 class="h2">${esc(about.h)}</h2>${about.p.map(t => `<p>${esc(t)}</p>`).join('')}</section>` : '';
