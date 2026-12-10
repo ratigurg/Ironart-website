@@ -143,11 +143,6 @@
       <image:caption>გლუვი შავი ლითონის ღობე. დამუშავებულია გამჭვირვალე ლაქით.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-spiral-staircase-between-walls.jpg</image:loc>
-      <image:title>შავი სპირალური კიბე</image:title>
-      <image:caption>შავი ლითონის სპირალური კიბე მოხრილი მოაჯირით.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
       <image:title>გარე ლითონის კიბე</image:title>
       <image:caption>პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.</image:caption>
@@ -487,11 +482,6 @@
       <image:loc>https://ironart.ge/img/ironart-black-fence-wall-lights-dusk.jpg</image:loc>
       <image:title>Black metal fence</image:title>
       <image:caption>Smooth black metal fence, finished with clear varnish.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-spiral-staircase-between-walls.jpg</image:loc>
-      <image:title>Black spiral staircase</image:title>
-      <image:caption>Black metal spiral staircase with a curved handrail between two walls.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
@@ -840,11 +830,6 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/kibeebi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/staircases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/kibeebi/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-spiral-staircase-between-walls.jpg</image:loc>
-      <image:title>შავი სპირალური კიბე</image:title>
-      <image:caption>შავი ლითონის სპირალური კიბე მოხრილი მოაჯირით.</image:caption>
-    </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
       <image:title>გარე ლითონის კიბე</image:title>
@@ -1234,11 +1219,6 @@
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/kibeebi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/staircases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/kibeebi/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-spiral-staircase-between-walls.jpg</image:loc>
-      <image:title>Black spiral staircase</image:title>
-      <image:caption>Black metal spiral staircase with a curved handrail between two walls.</image:caption>
-    </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
       <image:title>Exterior metal stair beside a concrete wall with vertical-bar railing</image:title>
@@ -1669,17 +1649,6 @@
       <image:loc>https://ironart.ge/img/ironart-black-fence-wall-lights-dusk.jpg</image:loc>
       <image:title>შავი ლითონის ღობე</image:title>
       <image:caption>გლუვი შავი ლითონის ღობე. დამუშავებულია გამჭვირვალე ლაქით.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ironart.ge/photo/shavi-spiraluri-kibe-ori-kedlis-shoris/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-spiraluri-kibe-ori-kedlis-shoris/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-spiral-staircase-between-walls/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-spiraluri-kibe-ori-kedlis-shoris/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-spiral-staircase-between-walls.jpg</image:loc>
-      <image:title>შავი სპირალური კიბე</image:title>
-      <image:caption>შავი ლითონის სპირალური კიბე მოხრილი მოაჯირით.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2417,17 +2386,6 @@
       <image:loc>https://ironart.ge/img/ironart-black-fence-wall-lights-dusk.jpg</image:loc>
       <image:title>Black metal fence</image:title>
       <image:caption>Smooth black metal fence, finished with clear varnish.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ironart.ge/en/photo/black-spiral-staircase-between-walls/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-spiraluri-kibe-ori-kedlis-shoris/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-spiral-staircase-between-walls/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-spiraluri-kibe-ori-kedlis-shoris/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-spiral-staircase-between-walls.jpg</image:loc>
-      <image:title>Black spiral staircase</image:title>
-      <image:caption>Black metal spiral staircase with a curved handrail between two walls.</image:caption>
     </image:image>
   </url>
   <url>
