@@ -293,21 +293,26 @@ function buildHome(lang) {
 const faqHtml = faq => `<div class="faqlist">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 const faqLd = faq => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 
-// optional longer text under a category's photos (data/categories.json about_h_*/about_*)
-const aboutHtml = about => about ? `<section class="catabout"><h2 class="h2">${esc(about.h)}</h2>${about.p.map(t => `<p>${esc(t)}</p>`).join('')}</section>` : '';
+// category intro (data/categories.json text_h_* / text_*): h1 + paragraphs above the photos, ending with the contact line
+const contactLine = lang => lang === 'ka'
+  ? `დაგვირეკეთ ან მოგვწერეთ <a href="${site.whatsapp}" target="_blank" rel="noopener">WhatsApp-ზე</a>: <a href="tel:${site.phone}">${esc(site.phoneDisplay)}</a>`
+  : `Call us or message us on <a href="${site.whatsapp}" target="_blank" rel="noopener">WhatsApp</a>: <a href="tel:${site.phone}">+995 ${esc(site.phoneDisplay)}</a>`;
+const catText = (lang, text) => `<div class="cattext">${text.map(t => `<p>${esc(t)}</p>`).join('')}<p class="catcontact">${contactLine(lang)}</p></div>`;
 
-function listingMain(lang, dir, { h1, intro, activeId, list, trail, about }) {
+function listingMain(lang, dir, { h1, intro, activeId, list, trail, text }) {
   const s = STR[lang];
-  return `${crumbs(lang, dir, trail)}
-  <section class="gallery inner">
-    <div class="ghead">
+  const head = text
+    ? `<div class="ghead cathead"><h1 class="h2">${esc(h1)}</h1>${catText(lang, text)}</div>`
+    : `<div class="ghead">
       <div><h1 class="h2">${esc(h1)}</h1></div>
       <p class="intro">${esc(intro)}</p>
-    </div>
+    </div>`;
+  return `${crumbs(lang, dir, trail)}
+  <section class="gallery inner">
+    ${head}
     ${filters(lang, dir, activeId)}
     ${grid(lang, dir, list)}
   </section>
-${aboutHtml(about)}
 ${ctaSection(lang)}`;
 }
 
@@ -339,8 +344,9 @@ function buildCategory(lang, c) {
   const altDirs = { ka: dirs.cat('ka', c), en: dirs.cat('en', c) };
   const intro = lang === 'ka' ? c.intro_ka : c.intro_en;
   const trail = [[s.crumbHome, dirs.home(lang)], [s.crumbWork, dirs.work(lang)], [catName(lang, c), dir]];
-  const about = c.about_ka ? { h: lang === 'ka' ? c.about_h_ka : c.about_h_en, p: lang === 'ka' ? c.about_ka : c.about_en } : null;
-  const main = listingMain(lang, dir, { h1: catName(lang, c), intro, activeId: c.id, list: byCat[c.id], trail, about });
+  const text = lang === 'ka' ? c.text_ka : c.text_en;
+  const h1 = (lang === 'ka' ? c.text_h_ka : c.text_h_en) || catName(lang, c);
+  const main = listingMain(lang, dir, { h1, intro, activeId: c.id, list: byCat[c.id], trail, text });
   const brand = s.brand;
   write(dir, page({ lang, dir, altDirs, title: `${catName(lang, c)} | ${brand}`, description: trunc(intro), main,
     og: ogOf(byCat[c.id][0], lang), ld: [collectionLd(lang, dir, catName(lang, c), trunc(intro), byCat[c.id]), crumbLd(trail)] }));

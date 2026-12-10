@@ -6,7 +6,19 @@
     "slug_ka": "chishkrebi-da-ghobeebi",
     "slug_en": "gates-and-fences",
     "intro_ka": "ვამზადებთ ლითონის ჭიშკრებს და ღობეებს თბილისში: ვერტიკალური და ჰორიზონტალური ლამელებით, პანელებით ან ჭედური ორნამენტით. თითოეულს ვაპროექტებთ თქვენი ეზოს და ფასადის მიხედვით.",
-    "intro_en": "We make metal gates and fences in Tbilisi, with vertical or horizontal slats, solid panels or forged ornament. Each one is designed to suit your yard and façade."
+    "intro_en": "We make metal gates and fences in Tbilisi, with vertical or horizontal slats, solid panels or forged ornament. Each one is designed to suit your yard and façade.",
+    "text_h_ka": "ჭიშკრები და ღობეები",
+    "text_ka": [
+      "ვამზადებთ ლითონის ჭიშკრებს და ღობეებს კერძო სახლისთვის, თანამედროვე დიზაინით ან ნაჭედი, ორნამენტიანი დეტალებით. ჭიშკარი შეიძლება იყოს გასაღები ან გასაგორებელი.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს, რომ ნახოთ, როგორ მოერგება თქვენს სახლს.",
+      "ლითონს ვამუშავებთ ანტიკოროზიული საღებავით ან თერმული შეღებვით. ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Gates and fences",
+    "text_en": [
+      "We make steel gates and fences for private houses, in a modern style or with hand-forged ornamental details. Gates can be swing or sliding.",
+      "Before fabrication we build a 3D model, so you can see how it will look with your house.",
+      "We finish the steel with anti-corrosion paint or a heat-cured coating. We work across Georgia. The price depends on design and materials."
+    ]
   },
   {
     "id": "stairs",
@@ -15,7 +27,19 @@
     "slug_ka": "kibeebi",
     "slug_en": "staircases",
     "intro_ka": "ლითონის კიბეები თბილისში: სპირალური, გარე და შიდა, ცენტრალურ კოჭზე დამაგრებული საფეხურებით. პროექტს წინასწარ 3D მოდელში ვამოწმებთ, რომ ადგილზე გადაკეთება არ დაგჭირდეთ.",
-    "intro_en": "Metal staircases in Tbilisi: spiral, exterior and interior, including steps mounted on a central spine. We check every project in a 3D model first, so nothing needs reworking on site."
+    "intro_en": "Metal staircases in Tbilisi: spiral, exterior and interior, including steps mounted on a central spine. We check every project in a 3D model first, so nothing needs reworking on site.",
+    "text_h_ka": "ლითონის კიბეები",
+    "text_ka": [
+      "ვამზადებთ ლითონის კიბეებს სახლის შიგნით და გარეთ: ხვეულ, სწორ და შემობრუნებულ კიბეებს, ლითონის ან ხის საფეხურებით. ვაკეთებთ ნებისმიერი დიზაინისა და სირთულის კიბეს.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს, რომ წინასწარ ნახოთ, როგორ ჩაჯდება თქვენს სივრცეში.",
+      "ლითონს ვამუშავებთ ანტიკოროზიული საღებავით ან თერმული შეღებვით. ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Steel staircases",
+    "text_en": [
+      "We make steel staircases for inside and outside the house: spiral, straight and turning stairs, with steel or timber treads. Any design, any level of complexity.",
+      "Before fabrication we build a 3D model, so you can see in advance how the stair sits in your space.",
+      "We finish the steel with anti-corrosion paint or a heat-cured coating. We work across Georgia. The price depends on design and materials."
+    ]
   },
   {
     "id": "railings",
@@ -25,20 +49,20 @@
     "slug_en": "railings",
     "intro_ka": "ვამზადებთ შიდა და გარე მოაჯირებს: მარტივი ვერტიკალური ბალუსტრებით ან ხელით მოხრილი ორნამენტული ხაზებით.",
     "intro_en": "We make interior and exterior railings, from simple vertical balusters to hand-bent ornamental lines. Curved railings are an everyday job in our workshop.",
-  "about_h_ka": "მოაჯირები შეკვეთით, თბილისში",
-  "about_h_en": "Railings made to order in Tbilisi",
-  "about_ka": [
-   "ვამზადებთ ლითონის მოაჯირებს კიბეებისთვის, აივნებისა და ტერასებისთვის, შენობის შიგნით და გარეთ: ვერტიკალური ბალუსტრებით, ჰორიზონტალური ზოლებით, მინასთან კომბინაციაში ან ხელით მოხრილი ორნამენტით.",
-   "განსაკუთრებით გვიყვარს რთული ფორმები: ხვეული და სპირალური კიბეების მოაჯირები, რომლებიც ზუსტად კიბის მრუდს მიჰყვება. ამისთვის კიბეს ადგილზე ვზომავთ, საჭიროებისას ვასკანერებთ და მოაჯირს 3D-ში ვაპროექტებთ, ასე რომ, საბოლოო ფორმას დამზადებამდე ხედავთ.",
-   "ხარისხი დეტალებშია: სუფთა შედუღება, მოხეხილი ნაკერები და მილიმეტრამდე ზუსტი ზომები. მზა ნაკეთობას ანტიკოროზიული გრუნტით ვფარავთ და ხარისხიანი ანკერებით ვამაგრებთ. ჩვეულებრივი ვადა 2–3 კვირაა, ლითონის კონსტრუქციაზე გარანტია 1 წელი.",
-   "ფასის გასაგებად WhatsApp-ზე გამოგზავნეთ კიბის ან აივნის ფოტო და სავარაუდო ზომები."
-  ],
-  "about_en": [
-   "We make steel railings for staircases, balconies and terraces, indoors and outdoors: vertical balusters, horizontal bars, combined with glass, or hand-bent ornamental lines.",
-   "Difficult shapes are our speciality: railings for curved and spiral staircases that follow the exact line of the stair. We measure the stair on site, scan it when needed and design the railing in 3D, so you see the final shape before it is made.",
-   "Quality is in the details: clean welds, ground-smooth seams and dimensions accurate to the millimetre. Finished work is primed against corrosion and fixed with quality anchors. Usual lead time is 2–3 weeks, with a 1-year warranty on the metal construction.",
-   "For a price, send a photo of the stair or balcony and rough dimensions on WhatsApp."
-  ]
+    "text_h_ka": "ლითონის მოაჯირები",
+    "text_ka": [
+      "ვამზადებთ ლითონის მოაჯირებს კიბის, აივნისა და ტერასისთვის, სახლის შიგნითაც და გარეთაც. ვაკეთებთ თანამედროვე, მარტივი ხაზებით და ნაჭედ, ორნამენტიან მოაჯირებს, ასევე შუშით ან ხის სახელურით.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს, რომ წინასწარ ნახოთ, როგორ მოერგება თქვენს დიზაინს.",
+      "ლითონს ვამუშავებთ ანტიკოროზიული საღებავით ან თერმული შეღებვით.",
+      "ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია რაოდენობაზე, დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Steel railings",
+    "text_en": [
+      "We make steel railings for staircases, balconies and terraces, indoors and out. Choose clean modern lines or hand-forged ornament, with glass panels or a timber handrail.",
+      "Before anything is made, we build a 3D model so you can see how the railing fits your interior or facade.",
+      "We finish the steel with anti-corrosion paint or a heat-cured coating.",
+      "We work across Georgia. The price depends on length, design and materials."
+    ]
   },
   {
     "id": "forging",
@@ -47,7 +71,17 @@
     "slug_ka": "forjireba",
     "slug_en": "forging",
     "intro_ka": "ორნამენტული მჭედლობა: ხვეულები, შუბისებური წვეროები და დეკორატიული ჭიშკრები. ნაჭედ ლითონს ხელით ვამუშავებთ და ვაწყობთ ესკიზიდან საბოლოო მონტაჟამდე.",
-    "intro_en": "Ornamental forging: scrolls, spear tips and decorative gates. We work the metal by hand and build each piece from first sketch to final installation."
+    "intro_en": "Ornamental forging: scrolls, spear tips and decorative gates. We work the metal by hand and build each piece from first sketch to final installation.",
+    "text_h_ka": "მჭედლობა",
+    "text_ka": [
+      "ხელით ნაჭედი ლითონის ელემენტები: ფოთლები, ხვეულები, ყვავილები და ორნამენტები ჭიშკრის, მოაჯირისა და დეკორისთვის. ვჭედავთ თქვენი ესკიზით ან ჩვენი დიზაინით.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს. ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Forging",
+    "text_en": [
+      "Hand-forged steel elements: leaves, scrolls, flowers and ornaments for gates, railings and decor. We forge to your sketch or to our own design.",
+      "Every piece is modelled in 3D before it is made. We work across Georgia. The price depends on design and materials."
+    ]
   },
   {
     "id": "doors",
@@ -56,7 +90,17 @@
     "slug_ka": "karebi-da-sarkmlebi",
     "slug_en": "doors-and-windows",
     "intro_ka": "ლითონის შესასვლელი კარები, პივოტ კარები და ლითონის ჩარჩოიანი სარკმლები. ზომებს ზუსტად თქვენს ღიობს ვუგებთ და ვამზადებთ ინდივიდუალურად.",
-    "intro_en": "Metal entrance doors, pivot doors and metal-framed windows. We measure your opening exactly and make each one to order."
+    "intro_en": "Metal entrance doors, pivot doors and metal-framed windows. We measure your opening exactly and make each one to order.",
+    "text_h_ka": "კარები და სარკმლები",
+    "text_ka": [
+      "ვამზადებთ ლითონის კარებს სახლისა და სარდაფისთვის, ასევე ფანჯრის გისოსებსა და ლითონის ჩარჩოებს. გისოსი შეიძლება იყოს მარტივი ან ნაჭედი, ორნამენტით.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს. ლითონს ვამუშავებთ ანტიკოროზიული საღებავით ან თერმული შეღებვით. ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Doors and windows",
+    "text_en": [
+      "We make steel doors for houses and basements, plus window grilles and steel frames. Grilles can be plain or hand-forged with ornament.",
+      "Every piece is modelled in 3D before fabrication. We finish the steel with anti-corrosion paint or a heat-cured coating. We work across Georgia. The price depends on design and materials."
+    ]
   },
   {
     "id": "grills",
@@ -65,7 +109,17 @@
     "slug_ka": "maqali-da-grili",
     "slug_en": "grill-and-bbq",
     "intro_ka": "ლითონის მაყალი და გრილი გუმბათით, გამოსაწევი უჯრებით და მოსახსნელი გისოსებით. ვამზადებთ ეზოსა და ტერასისთვის, თქვენი ზომის მიხედვით.",
-    "intro_en": "Metal barbecue grill with a hood, pull-out drawers and removable grates. Made to your size for a yard or terrace."
+    "intro_en": "Metal barbecue grill with a hood, pull-out drawers and removable grates. Made to your size for a yard or terrace.",
+    "text_h_ka": "მაყალი და გრილი",
+    "text_ka": [
+      "ვამზადებთ ლითონის მაყლებს, გრილებს და მაყლის თავსახურებს ეზოსა და ტერასისთვის. შეიძლება იყოს გადასატანი ან ადგილზე ჩაშენებული.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს, რომ ნახოთ, როგორ მოერგება თქვენს ეზოს. ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Grills and BBQ",
+    "text_en": [
+      "We make steel mangals, grills and grill hoods for gardens and terraces, either portable or built in on site.",
+      "Before fabrication we build a 3D model, so you can see how it will fit your garden. We work across Georgia. The price depends on design and materials."
+    ]
   },
   {
     "id": "furniture",
@@ -74,7 +128,17 @@
     "slug_ka": "aveji-da-dekori",
     "slug_en": "furniture-and-decor",
     "intro_ka": "ლითონის მაგიდები და ინტერიერის აქცენტები ინდივიდუალური შეკვეთით. ძველ ხელობას თანამედროვე, სუფთა ფორმებს ვუთავსებთ.",
-    "intro_en": "Custom metal tables and interior accents. Traditional craft, clean contemporary forms."
+    "intro_en": "Custom metal tables and interior accents. Traditional craft, clean contemporary forms.",
+    "text_h_ka": "ავეჯი და დეკორი",
+    "text_ka": [
+      "ვამზადებთ ლითონის მაგიდებს, სკამებს, თაროებს, ჩარჩოებს და სხვა დეკორს სახლის, ოფისისა და კაფესთვის. ლითონს ხშირად ვუთავსებთ ხეს ან შუშას.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს, რომ ნახოთ, როგორ მოერგება თქვენს ინტერიერს. ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Furniture and decor",
+    "text_en": [
+      "We make steel tables, benches, shelving, frames and other decor for homes, offices and cafes, often combining steel with wood or glass.",
+      "Before fabrication we build a 3D model, so you can see how it will fit your interior. We work across Georgia. The price depends on design and materials."
+    ]
   },
   {
     "id": "fireplaces",
@@ -83,7 +147,17 @@
     "slug_ka": "bukhrebi",
     "slug_en": "fireplaces",
     "intro_ka": "ლითონის ჩარჩოები და ბუხრის კონსტრუქციები ქვის ან ფილის მოპირკეთებისთვის.",
-    "intro_en": "Metal frames and fireplace structures for stone or tile surrounds, measured exactly to your fireplace opening."
+    "intro_en": "Metal frames and fireplace structures for stone or tile surrounds, measured exactly to your fireplace opening.",
+    "text_h_ka": "ბუხრები",
+    "text_ka": [
+      "ვამზადებთ ლითონის ბუხრებს, ბუხრის კარებს, დეფლექტორებს და ბუხრის ჩარჩოებს. ბუხარი შეიძლება იყოს თანამედროვე, შავი ლითონით, ან ნაჭედი დეტალებით.",
+      "დამზადებამდე ვამზადებთ 3D მოდელს, რომ ნახოთ, როგორ მოერგება თქვენს ინტერიერს. ვმუშაობთ მთელ საქართველოში. ფასი დამოკიდებულია დიზაინსა და მასალაზე."
+    ],
+    "text_h_en": "Fireplaces",
+    "text_en": [
+      "We make steel fireplaces, fireplace doors, deflectors and surrounds, in a modern black-steel style or with forged details.",
+      "Before fabrication we build a 3D model, so you can see how it will fit your interior. We work across Georgia. The price depends on design and materials."
+    ]
   },
   {
     "id": "3d",
@@ -92,6 +166,14 @@
     "slug_ka": "3d-vizualizatsiebi",
     "slug_en": "3d-visualisations",
     "intro_ka": "ყველა ნაკეთობას დამზადებამდე 3D მოდელში ვაპროექტებთ. ვასკანირებთ არსებულ სივრცეს და ზუსტი ზომებით ვაწყობთ კიბის, ჭიშკრის და მოაჯირის მოდელს.",
-    "intro_en": "Every piece is modelled in 3D before fabrication. We scan the existing space and build staircase, gate and railing models to exact measurements."
+    "intro_en": "Every piece is modelled in 3D before fabrication. We scan the existing space and build staircase, gate and railing models to exact measurements.",
+    "text_h_ka": "3D ვიზუალიზაციები",
+    "text_ka": [
+      "ყოველი შეკვეთის დამზადებამდე ვამზადებთ 3D მოდელს. ასე წინასწარ ნახავთ, როგორ მოერგება ნაკეთობა თქვენს სახლსა და დიზაინს, და ცვლილებებს დამზადებამდე შევიტანთ. მაქსიმალური სიზუსტისთვის ვაკეთებთ 3D სკანირებასაც."
+    ],
+    "text_h_en": "3D visualisations",
+    "text_en": [
+      "Every order is modelled in 3D before it is made. You see in advance how the piece will fit your home and design, and any changes happen before fabrication. For the highest accuracy we also 3D-scan the space."
+    ]
   }
 ]
