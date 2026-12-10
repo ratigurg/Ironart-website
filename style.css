@@ -149,8 +149,8 @@ model-viewer{position:absolute;inset:0;width:100%;height:100%;background:transpa
 /* category intro above the photos */
 .cathead{flex-direction:column;align-items:flex-start;gap:20px}
 .cattext{max-width:68ch}
-.cattext p{font-size:17px;line-height:1.7;margin-bottom:12px;text-wrap:pretty}
-.cattext .catcontact{margin-top:8px;font-weight:600}
+.ghead .cattext p{max-width:none;font-size:17px;line-height:1.7;margin-bottom:12px;color:var(--ink);text-wrap:pretty}
+.ghead .cattext .catcontact{margin-top:8px;font-weight:600}
 .cattext a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 .cattext a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 
