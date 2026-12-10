@@ -131,10 +131,16 @@
    "desc_en":"Exterior metal staircase with a black vertical-bar railing and side bracing,",
    "slug_ka":"kibe-qvemodan-vertikaluri-moajiri","slug_en":"metal-stair-viewed-from-below"},
 
-  {"file":"Images/selected/IMG_7357.jpg","category":"stairs","featured":false,
+  {"file":"Images/selected/glass-railing-stair-finished.jpg","category":"stairs","featured":false,"group":"glass-railing-stair",
+   "title_ka":"კიბე მარმარილოს საფეხურებით და მინის მოაჯირით","title_en":"Staircase with marble treads and a glass railing",
+   "desc_ka":"შავი ლითონის კიბე მასიური გვერდითი კოჭით, მარმარილოს საფეხურებით და მინის მოაჯირით.",
+   "desc_en":"Black steel staircase with a massive side stringer, marble treads and a frameless glass railing.",
+   "slug_ka":"kibe-marmarilos-safekhurebit-minis-moajirit","slug_en":"staircase-marble-treads-glass-railing"},
+
+  {"file":"Images/selected/IMG_7357.jpg","category":"stairs","featured":false,"group":"glass-railing-stair",
    "title_ka":"ლითონის კიბე მინის მოაჯირით","title_en":"Open-tread metal staircase between raw concrete walls",
-   "desc_ka":"შავი ლითონის კიბე მასიური გვერდითი კოჭით, ინტეგრირებული მინის სამაგრები მოაჯირისთვის.",
-   "desc_en":"Black metal staircase with glass railing mounts.",
+   "desc_ka":"იგივე კიბე მონტაჟის ეტაპზე: შავი ლითონის კარკასი მასიური გვერდითი კოჭით.",
+   "desc_en":"The same staircase during installation: black steel frame with a massive side stringer.",
    "slug_ka":"lithonis-kibe-ghia-safekhurebit","slug_en":"open-tread-metal-staircase-concrete-walls"},
 
   {"file":"Images/selected/central-spine-stair-wood-treads.jpg","category":"stairs","featured":false,"group":"central-spine-stair",

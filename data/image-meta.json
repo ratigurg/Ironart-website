@@ -131,6 +131,12 @@
   "tw": 600,
   "th": 750
  },
+ "staircase-marble-treads-glass-railing": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
+ },
  "open-tread-metal-staircase-concrete-walls": {
   "w": 1200,
   "h": 1500,
