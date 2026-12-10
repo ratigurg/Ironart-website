@@ -221,7 +221,9 @@
     "კარზე ხის ან MDF-ის მოპირკეთებასაც აკეთებთ?",
     "არა, ჩვენ ვამზადებთ ლითონის ნაწილს. ხის ან MDF-ის მოპირკეთებას ცალკე სპეციალისტი აკეთებს."
    ]
-  ]
+  ],
+  "photosWord": "ფოტო",
+  "workPhotosL": "ამ ნამუშევრის ფოტოები"
  },
  "en": {
   "nav": [
@@ -445,6 +447,8 @@
     "Do you also do wood or MDF cladding on doors?",
     "No, we make the metal part. Wood or MDF cladding is done separately by another specialist."
    ]
-  ]
+  ],
+  "photosWord": "photos",
+  "workPhotosL": "Photos of this work"
  }
 }

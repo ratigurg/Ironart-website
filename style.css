@@ -188,6 +188,16 @@ footer .logo{margin:0;font-size:16px}
 .pimg{position:relative;max-width:100%;line-height:0;touch-action:pan-y}
 .pp figure img{width:auto;max-width:100%;height:auto;max-height:82vh;object-fit:contain}
 .pnav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:60px;display:flex;align-items:center;justify-content:center;background:rgba(32,30,29,.72);border:1px solid rgba(243,242,242,.3);color:#f3f2f2;text-decoration:none;line-height:1}
+.card .ph{position:relative}
+.card .nph{position:absolute;left:8px;bottom:8px;padding:4px 8px;background:rgba(32,30,29,.78);color:#f3f2f2;font-size:12px;line-height:1.2;letter-spacing:.02em}
+.pp figure{flex-direction:column;align-items:center}
+.pstrip{display:flex;align-items:center;gap:8px;padding:12px;width:100%;overflow-x:auto}
+.pstrip a{flex:none;width:64px;height:64px;opacity:.55;border:2px solid transparent;line-height:0}
+.pstrip a[aria-current]{opacity:1;border-color:var(--acc)}
+.pstrip a:hover{opacity:1}
+.pstrip a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.pstrip img{width:100%;height:100%;object-fit:cover}
+.pcount{margin-left:auto;padding-left:8px;font-size:13px;color:var(--mute);white-space:nowrap}
 .pnav.prev{left:0}.pnav.next{right:0}
 .pnav:hover{background:var(--acc);border-color:var(--acc);color:#f3f2f2}
 @media (max-width:639px){.pnav{width:44px;height:52px}}

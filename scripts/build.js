@@ -68,6 +68,16 @@ const imgBase = p => 'img/ironart-' + p.slug_en;
 
 const byCat = Object.fromEntries(cats.map(c => [c.id, photos.filter(p => p.category === c.id)]));
 const photosInCatOrder = cats.flatMap(c => byCat[c.id]);
+// A "work" is one project: photos sharing a group (a photo without a group is its own work).
+// Listings show one card per work (its featured photo, else its first); the work's other photos are reached from its photo pages.
+const groupKey = p => p.group || p.slug_en;
+const groupPhotos = {};
+for (const p of photosInCatOrder) (groupPhotos[groupKey(p)] ||= []).push(p);
+// a featured photo leads its work (it is the one shown in listings)
+for (const g of Object.values(groupPhotos)) g.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+const siblingsOf = p => groupPhotos[groupKey(p)];
+const worksOnly = list => list.filter(p => siblingsOf(p)[0] === p);
+const worksInCatOrder = worksOnly(photosInCatOrder);
 const byFile = Object.fromEntries(photos.map(p => [p.file, p]));
 
 // ---------- templates ----------
@@ -115,12 +125,12 @@ function card(lang, dir, p, idx) {
   const m = meta[p.slug_en];
   const t = esc(pTitle(lang, p));
   return `<a class="card" href="${href(dir, dirs.photo(lang, p))}">
-  <div class="ph"><picture><source type="image/webp" srcset="${base}-thumb.webp"><img src="${base}-thumb.jpg" alt="${t}" width="${m.tw}" height="${m.th}" loading="lazy" decoding="async"></picture></div>
+  <div class="ph"><picture><source type="image/webp" srcset="${base}-thumb.webp"><img src="${base}-thumb.jpg" alt="${t}" width="${m.tw}" height="${m.th}" loading="lazy" decoding="async"></picture>${siblingsOf(p).length > 1 ? `<span class="nph">${siblingsOf(p).length} ${esc(STR[lang].photosWord)}</span>` : ''}</div>
   <div class="cap"><span class="t">${t}</span><span class="cnt">${esc(catName(lang, catById[p.category]))}</span></div>
 </a>`;
 }
 const grid = (lang, dir, list) =>
-  `<div class="grid">${list.map((p, i) => card(lang, dir, p, i + 1)).join('')}</div>`;
+  `<div class="grid">${worksOnly(list).map((p, i) => card(lang, dir, p, i + 1)).join('')}</div>`;
 
 function ctaSection(lang, { photo = false } = {}) {
   // Same block as the home "contact" section; no map on inner pages
@@ -361,17 +371,27 @@ function buildPhoto(lang, p) {
   const base = root + imgBase(p);
   const m = meta[p.slug_en];
   const t = pTitle(lang, p);
-  const list = byCat[c.id];
-  const i = list.indexOf(p);
-  const n = list.length;
-  // prev/next walk the whole site in category order (a category's last photo leads to the next category)
-  const gi = photosInCatOrder.indexOf(p);
-  const gn = photosInCatOrder.length;
-  const prev = photosInCatOrder[(gi - 1 + gn) % gn];
-  const next = photosInCatOrder[(gi + 1) % gn];
+  const sib = siblingsOf(p);
+  const si = sib.indexOf(p);
+  const work = sib[0];
+  // pager (below): previous / next work across the site in category order
+  const wi = worksInCatOrder.indexOf(work);
+  const wn = worksInCatOrder.length;
+  const prev = worksInCatOrder[(wi - 1 + wn) % wn];
+  const next = worksInCatOrder[(wi + 1) % wn];
+  // arrows on the image: through this work's photos when it has several, otherwise to the previous / next work
+  const iprev = sib.length > 1 ? sib[(si - 1 + sib.length) % sib.length] : prev;
+  const inext = sib.length > 1 ? sib[(si + 1) % sib.length] : next;
   const lbl = (word, q) => esc(q.category === p.category ? word : `${word} · ${catName(lang, catById[q.category])}`);
+  const catWorks = worksOnly(byCat[c.id]);
+  const ci = catWorks.indexOf(work);
   const related = [];
-  for (let k = 1; k < n && related.length < 4; k++) related.push(list[(i + k) % n]);
+  for (let k = 1; k < catWorks.length && related.length < 4; k++) related.push(catWorks[(ci + k) % catWorks.length]);
+  const strip = sib.length > 1 ? `
+    <nav class="pstrip" aria-label="${esc(s.workPhotosL)}">${sib.map((q, k) => {
+      const qb = root + imgBase(q), qm = meta[q.slug_en];
+      return `<a href="${href(dir, dirs.photo(lang, q))}"${q === p ? ' aria-current="true"' : ''} aria-label="${esc(s.workPhotosL)} ${k + 1} / ${sib.length}"><picture><source type="image/webp" srcset="${qb}-thumb.webp"><img src="${qb}-thumb.jpg" alt="" width="${qm.tw}" height="${qm.th}" loading="lazy" decoding="async"></picture></a>`;
+    }).join('')}<span class="pcount">${si + 1} / ${sib.length}</span></nav>` : '';
 
   const pager = `
   <nav class="pager" aria-label="${esc(s.pagerL)}">
@@ -396,8 +416,8 @@ function buildPhoto(lang, p) {
   const main = `${crumbs(lang, dir, trail)}
   <section class="pp">
     <figure><div class="pimg"><picture><source type="image/webp" srcset="${base}.webp"><img src="${base}.jpg" alt="${esc(t)}" width="${m.w}" height="${m.h}" fetchpriority="high" decoding="async"></picture>
-      <a class="pnav prev" href="${href(dir, dirs.photo(lang, prev))}" rel="prev" aria-label="${esc(s.prev)}: ${esc(pTitle(lang, prev))}">${ARROW_L}</a>
-      <a class="pnav next" href="${href(dir, dirs.photo(lang, next))}" rel="next" aria-label="${esc(s.next)}: ${esc(pTitle(lang, next))}">${ARROW}</a></div></figure>
+      <a class="pnav prev" href="${href(dir, dirs.photo(lang, iprev))}" aria-label="${esc(s.prev)}: ${esc(pTitle(lang, iprev))}">${ARROW_L}</a>
+      <a class="pnav next" href="${href(dir, dirs.photo(lang, inext))}" aria-label="${esc(s.next)}: ${esc(pTitle(lang, inext))}">${ARROW}</a></div>${strip}</figure>
     <div class="pinfo">
       <div class="label"><span class="sq"></span><a href="${href(dir, dirs.cat(lang, c))}">${esc(catName(lang, c))}</a></div>
       <h1>${esc(t)}</h1>

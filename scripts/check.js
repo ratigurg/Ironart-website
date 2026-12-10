@@ -123,22 +123,35 @@ for (const l of rd) {
   if (fs.existsSync(fp(from)) && fs.statSync(fp(from)).isFile()) { bad++; console.log(`  redirect source still exists as a page: ${from}`); }
   if (code !== '301') { bad++; console.log(`  redirect is not 301: ${l}`); }
 }
-// photo pages: arrows on the photo point to the same pages as the pager below it
+// photo pages: a work with several photos has a strip of them and its arrows step through that strip;
+// a single-photo work's arrows point to the same pages as the pager below it
+const stripOf = (u, h) => { const m = h.match(/<nav class="pstrip"[\s\S]*?<\/nav>/); return m ? [...m[0].matchAll(/<a href="([^"]+)"/g)].map(x => new URL(x[1], u).href) : null; };
+const reached = new Set();
 for (const u of Object.keys(byUrl).filter(u => /\/photo\/[^/]+\/$/.test(u))) {
   const h = fs.readFileSync(byUrl[u], 'utf8');
   const ov = (re) => (h.match(re) || [])[1];
   const pn = ov(/<a class="pnav prev" href="([^"]+)"/), nn = ov(/<a class="pnav next" href="([^"]+)"/);
   const pp = ov(/<a href="([^"]+)" rel="prev"/), np = ov(/<a class="nx" href="([^"]+)" rel="next"/);
-  if (!pn || !nn || pn !== pp || nn !== np) { bad++; console.log(`  photo arrows differ from pager on ${u}`); }
+  const strip = stripOf(u, h);
+  reached.add(u);
+  if (strip) {
+    strip.forEach(x => reached.add(x));
+    if (!strip.includes(u) || !pn || !nn || !strip.includes(new URL(pn, u).href) || !strip.includes(new URL(nn, u).href)) { bad++; console.log(`  photo arrows leave the work's photos on ${u}`); }
+  } else if (!pn || !nn || pn !== pp || nn !== np) { bad++; console.log(`  photo arrows differ from pager on ${u}`); }
 }
-// photo pager: following rel="next" on the ka pages visits every photo once and returns to the start
+// photo pager: following rel="next" on the ka pages visits every work once (its first photo) and returns to the start;
+// every photo page is reachable from its work's strip
 const photoPages = Object.keys(byUrl).filter(u => /^https?:\/\/[^/]+\/photo\/[^/]+\/$/.test(u));
+const isCover = u => { const st = stripOf(u, fs.readFileSync(byUrl[u], 'utf8')); return !st || st[0] === u; };
+const covers = photoPages.filter(isCover);
 const nextOf = u => { const h = fs.readFileSync(byUrl[u], 'utf8'); const m = h.match(/<a class="nx" href="([^"]+)" rel="next"/); return m && new URL(m[1], u).href; };
 const prevOf = u => { const h = fs.readFileSync(byUrl[u], 'utf8'); const m = h.match(/<a href="([^"]+)" rel="prev"/); return m && new URL(m[1], u).href; };
 {
-  const start = photoPages[0]; const visited = new Set(); let u = start;
+  const start = covers[0]; const visited = new Set(); let u = start;
   while (u && !visited.has(u)) { visited.add(u); const n = nextOf(u); if (!n || prevOf(n) !== u) { bad++; console.log(`  pager not reciprocal at ${u}`); break; } u = n; }
-  if (visited.size !== photoPages.length || u !== start) { bad++; console.log(`  pager chain visits ${visited.size}/${photoPages.length} photos`); }
+  if (visited.size !== covers.length || u !== start) { bad++; console.log(`  pager chain visits ${visited.size}/${covers.length} works`); }
+  const lost = photoPages.filter(x => !reached.has(x));
+  if (lost.length) { bad++; console.log(`  photo pages not linked from any work: ${lost.length}`); }
 }
 console.log(`checked ${pages.length} pages, ${refs} local references, ${locs.length} sitemap URLs, ${imgs} sitemap images, ${bad} problem(s)`);
 process.exit(bad ? 1 : 0);
