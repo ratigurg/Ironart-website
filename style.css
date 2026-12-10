@@ -52,8 +52,8 @@ header nav a{color:var(--ink);text-decoration:none;font-size:14px}header nav a:h
 /* hero */
 .hero{padding:clamp(40px,5vw,72px) var(--px);display:flex;flex-wrap:wrap;align-items:center;gap:clamp(36px,4vw,64px);min-height:calc(100vh - 62px)}
 .hero-txt{flex:1 1 380px;display:flex;flex-direction:column;gap:28px}
-.hero h1{font-size:clamp(44px,5.8vw,96px);line-height:1;letter-spacing:-.02em}
-.hero h1 .a{font-weight:300}
+.hero h1{font-size:clamp(44px,5.8vw,96px);line-height:1;letter-spacing:-.02em;font-weight:300}
+.hero h1 span{font-weight:inherit}
 .lead{max-width:460px;font-size:17px;line-height:1.6;color:var(--l3);text-wrap:pretty}
 .viewer{flex:1.5 1 520px;min-width:0;display:flex;flex-direction:column;border:1px solid var(--dline);background:var(--ink)}
 .vbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;border-bottom:1px solid var(--dline)}
