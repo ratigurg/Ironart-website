@@ -36,10 +36,10 @@
   "th": 750
  },
  "dark-brown-metal-gate-panels": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
  },
  "black-metal-fence-sections": {
   "w": 1200,
@@ -103,15 +103,15 @@
  },
  "exterior-stair-checker-plate-treads": {
   "w": 1200,
-  "h": 1500,
+  "h": 1600,
   "tw": 600,
-  "th": 750
+  "th": 800
  },
  "metal-stair-projecting-from-wall": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
  },
  "exterior-stair-building-under-construction": {
   "w": 1200,
@@ -137,6 +137,12 @@
   "tw": 600,
   "th": 750
  },
+ "central-spine-staircase-wooden-treads": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
+ },
  "central-spine-floating-step-staircase": {
   "w": 1200,
   "h": 1500,
@@ -156,10 +162,28 @@
   "th": 750
  },
  "metal-staircase-horizontal-bar-railing": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
+ },
+ "steel-staircase-wooden-treads-handrail": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
+ },
+ "cantilever-staircase-wooden-treads": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
+ },
+ "staircase-wooden-treads-horizontal-railing": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
  },
  "finished-black-spiral-staircase": {
   "w": 901,
@@ -174,8 +198,8 @@
   "th": 450
  },
  "winding-steel-stair-brick-interior": {
-  "w": 1086,
-  "h": 1448,
+  "w": 1200,
+  "h": 1600,
   "tw": 600,
   "th": 800
  },
@@ -221,6 +245,12 @@
   "tw": 600,
   "th": 800
  },
+ "french-balcony-steel-railings": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
+ },
  "church-wrought-iron-gate-brick-arch": {
   "w": 1200,
   "h": 1500,
@@ -228,10 +258,10 @@
   "th": 750
  },
  "church-wrought-iron-gate-leaf-scrollwork": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1280,
+  "h": 1600,
   "tw": 600,
-  "th": 750
+  "th": 751
  },
  "church-wrought-iron-scroll-detail": {
   "w": 1200,
@@ -263,23 +293,53 @@
   "tw": 600,
   "th": 800
  },
+ "steel-glass-partition-door": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
+ },
+ "steel-glass-partition-open-door": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
+ },
  "window-black-frame-wooden-slat-shutters": {
   "w": 1200,
   "h": 1500,
   "tw": 600,
   "th": 750
  },
- "black-metal-barbecue-grill-hood": {
-  "w": 1200,
-  "h": 1500,
+ "steel-door-wooden-slats": {
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
+ },
+ "black-metal-barbecue-grill-hood": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
  },
  "grill-pull-out-drawer-chain-grate": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
+ },
+ "black-metal-grill-side-view": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
+ },
+ "black-steel-dining-table-interior": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
  },
  "metal-table-patina-effect": {
   "w": 1200,
@@ -292,6 +352,18 @@
   "h": 1500,
   "tw": 600,
   "th": 750
+ },
+ "fireplace-doors-gothic-arch-pattern": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
+ },
+ "fireplace-doors-gothic-arch-side-view": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
  },
  "spiral-staircase-3d-model": {
   "w": 1400,

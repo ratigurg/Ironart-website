@@ -36,9 +36,9 @@
       <image:caption>დიდი შავი ლითონის მაყალი გუმბათით და საკვამურით, ორი გისოსით და გამოსაწევი უჯრით.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-metal-table-patina-effect.jpg</image:loc>
-      <image:title>ლითონის მაგიდა პატინის ეფექტით</image:title>
-      <image:caption>ლითონის დიდი მაგიდა პატინის ეფექტით, გლუვი ზედაპირით და თაღისებური ამონაჭრებით გვერდებზე. ფოტო ეზოშია გადაღებული.</image:caption>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>შავი ლითონის სასადილო მაგიდა ინტერიერში</image:title>
+      <image:caption>გრძელი შავი ლითონის სასადილო მაგიდა თაღისებური ამონაჭრებით გვერდებზე, დამონტაჟებული სახლში.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
@@ -82,9 +82,9 @@
       <image:caption>Large black metal barbecue grill with a hood and chimney, two grates and a pull-out drawer.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-metal-table-patina-effect.jpg</image:loc>
-      <image:title>Metal table with a patina effect</image:title>
-      <image:caption>Large metal table with a patina effect, a smooth top and arched cut-outs in its sides, photographed outdoors.</image:caption>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>Black steel dining table in an interior</image:title>
+      <image:caption>Long black steel dining table with arched cut-outs in its sides, installed in a house.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
@@ -129,8 +129,8 @@
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-dark-brown-metal-gate-panels.jpg</image:loc>
-      <image:title>შავი ფერის ლითონის ჭიშკარი გაყოფილი პანელებით</image:title>
-      <image:caption>შავი ლითონის ჭიშკარი, რომლის ზედაპირი ჰორიზონტალური და ვერტიკალური გამყოფებით.</image:caption>
+      <image:title>ანთრაციტისფერი ლითონის ჭიშკარი გაყოფილი პანელებით</image:title>
+      <image:caption>ფართო ანთრაციტისფერი ლითონის ჭიშკარი, რომლის ზედაპირი ჰორიზონტალური და ვერტიკალური გამყოფებით პანელებადაა დაყოფილი.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-metal-fence-sections.jpg</image:loc>
@@ -190,7 +190,7 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-stair-projecting-from-wall.jpg</image:loc>
       <image:title>რკინის კიბე მოაჯირით</image:title>
-      <image:caption>ლითონის კიბე შავი მოაჯირით,</image:caption>
+      <image:caption>გარე ლითონის კიბე შავი ვერტიკალური მოაჯირით, რომელიც შენობის კედელს მიჰყვება და ბრტყელ სახურავზე ადის.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-building-under-construction.jpg</image:loc>
@@ -213,6 +213,11 @@
       <image:caption>შავი ლითონის კიბე მასიური გვერდითი კოჭით, ინტეგრირებული მინის სამაგრები მოაჯირისთვის.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-central-spine-staircase-wooden-treads.jpg</image:loc>
+      <image:title>კიბე ცენტრალური კოჭით და ხის საფეხურებით</image:title>
+      <image:caption>ორმარშიანი კიბე ერთ ცენტრალურ ლითონის კოჭზე, ხის საფეხურებით, თეთრ ინტერიერში.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-central-spine-floating-step-staircase.jpg</image:loc>
       <image:title>კიბე ცენტრალური კოჭით</image:title>
       <image:caption>შავი ლითონის კიბე, რომლის საფეხურები ერთ ცენტრალურ კოჭზეა დამაგრებული, ხის საფეხურებისთვის.</image:caption>
@@ -231,6 +236,21 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>ლითონის კიბე ჰორიზონტალური მოაჯირით ინტერიერში</image:title>
       <image:caption>შავი ლითონის კიბე ხის საფეხურებით და ჰორიზონტალური ღეროებისგან აწყობილი მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
+      <image:title>ლითონის კიბე ხის საფეხურებით და მოაჯირით</image:title>
+      <image:caption>სწორი ერთმარშიანი კიბე შავი ლითონის კოსოურით, ხის საფეხურებით და მარტივი ლითონის მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-cantilever-staircase-wooden-treads.jpg</image:loc>
+      <image:title>კონსოლური კიბე ხის საფეხურებით</image:title>
+      <image:caption>კედელზე დამაგრებული ლითონის კიბე ხის საფეხურებით, დიდი ფანჯრის მქონე ორსიმაღლიან სივრცეში.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-wooden-treads-horizontal-railing.jpg</image:loc>
+      <image:title>კიბე ხის საფეხურებით და ჰორიზონტალური მოაჯირით</image:title>
+      <image:caption>რამდენიმემარშიანი ლითონის კიბე ხის საფეხურებით და შავი ჰორიზონტალური მოაჯირით, ხედი ზემოდან.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-finished-black-spiral-staircase.jpg</image:loc>
@@ -283,6 +303,11 @@
       <image:caption>შავი ლითონის აივნის მოაჯირი ვერტიკალური ძელებით და ორმაგი ჰორიზონტალური სარტყლებით, სახურავიან აივანზე.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-french-balcony-steel-railings.jpg</image:loc>
+      <image:title>ფრანგული აივნის ლითონის მოაჯირები</image:title>
+      <image:caption>შავი ლითონის მოაჯირები ფრანგული აივნებისთვის, ვერტიკალური ძელებით, იმავე სახლზე, სადაც აივნის მოაჯირი.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-church-wrought-iron-gate-brick-arch.jpg</image:loc>
       <image:title>ეკლესიის ჭედური ჭიშკარი აგურის თაღში</image:title>
       <image:caption>ხელით ნაჭედი ორნამენტებით დამზადებული ეკლესიის ჭიშკარი: ორფრთიანი, წითელი აგურის თაღში, ხვეულებით და შუბისებური წვეროებით.</image:caption>
@@ -318,9 +343,24 @@
       <image:caption>ნაცრისფერი ლითონის პივოტ კარი გლუვი ზედაპირით, ჰორიზონტალური ხაზებით და ლითონის ჩარჩოთი.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-door.jpg</image:loc>
+      <image:title>ლითონის და მინის ტიხარი კარით</image:title>
+      <image:caption>შავი ლითონის ჩარჩოთი და გამჭვირვალე მინით აწყობილი ტიხარი კარით, ინდუსტრიული სტილით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-open-door.jpg</image:loc>
+      <image:title>ლითონის და მინის ტიხარი კარით</image:title>
+      <image:caption>შავი ლითონის ჩარჩოთი და გამჭვირვალე მინით აწყობილი ტიხარი კარით, ინდუსტრიული სტილით.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-window-black-frame-wooden-slat-shutters.jpg</image:loc>
       <image:title>ფანჯარა ხის ლამელებიანი ფარებით შავ ჩარჩოში</image:title>
       <image:caption>ფანჯარა შავი ლითონის ჩარჩოთი. მას ხის ვერტიკალური ლამელებით აწყობილი ფარები აქვს, რომელთაგან ერთი ღიაა.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-door-wooden-slats.jpg</image:loc>
+      <image:title>ლითონის კარი ხის ლამელებით</image:title>
+      <image:caption>შესასვლელი ლითონის კარი, რომელიც ხის ვერტიკალური ლამელებითაა მოპირკეთებული, ქვის კედელთან.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-metal-barbecue-grill-hood.jpg</image:loc>
@@ -333,6 +373,16 @@
       <image:caption>დიდი შავი ლითონის მაყალი გუმბათით და საკვამურით, ორი გისოსით და გამოსაწევი უჯრით.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-grill-side-view.jpg</image:loc>
+      <image:title>შავი ლითონის მაყალი გუმბათით და ორი გისოსით</image:title>
+      <image:caption>დიდი შავი ლითონის მაყალი გუმბათით და საკვამურით, ორი გისოსით და გამოსაწევი უჯრით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>შავი ლითონის სასადილო მაგიდა ინტერიერში</image:title>
+      <image:caption>გრძელი შავი ლითონის სასადილო მაგიდა თაღისებური ამონაჭრებით გვერდებზე, დამონტაჟებული სახლში.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-table-patina-effect.jpg</image:loc>
       <image:title>ლითონის მაგიდა პატინის ეფექტით</image:title>
       <image:caption>ლითონის დიდი მაგიდა პატინის ეფექტით, გლუვი ზედაპირით და თაღისებური ამონაჭრებით გვერდებზე. ფოტო ეზოშია გადაღებული.</image:caption>
@@ -341,6 +391,16 @@
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
       <image:title>ბუხარი შავი ლითონის ჩარჩოთი, ფილით მოპირკეთებულ ნიშაში</image:title>
       <image:caption>ბუხარი შავი ლითონის ჩარჩოთი, ღია ფერის ფილებით მოპირკეთებულ ნიშაში. ზემოთ თაროზე მცირე დეკორატიული ნივთებია.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-pattern.jpg</image:loc>
+      <image:title>ბუხრის ორფრთიანი ლითონის კარი თაღოვანი ორნამენტით</image:title>
+      <image:caption>ბუხრის შავი ლითონის ორფრთიანი კარი გოთიკური თაღების ორნამენტით და ბადით, გრანიტის ჩარჩოში.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-side-view.jpg</image:loc>
+      <image:title>ბუხრის ორფრთიანი ლითონის კარი თაღოვანი ორნამენტით</image:title>
+      <image:caption>ბუხრის შავი ლითონის ორფრთიანი კარი გოთიკური თაღების ორნამენტით და ბადით, გრანიტის ჩარჩოში.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-spiral-staircase-3d-model.jpg</image:loc>
@@ -415,8 +475,8 @@
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-dark-brown-metal-gate-panels.jpg</image:loc>
-      <image:title>Dark brown metal gate with panelled surface</image:title>
-      <image:caption>Dark brown metal gate whose surface is divided into panels by horizontal and vertical dividers.</image:caption>
+      <image:title>Anthracite metal gate with panelled surface</image:title>
+      <image:caption>Wide anthracite metal gate whose surface is divided into panels by horizontal and vertical dividers.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-metal-fence-sections.jpg</image:loc>
@@ -476,7 +536,7 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-stair-projecting-from-wall.jpg</image:loc>
       <image:title>Metal stair with railing</image:title>
-      <image:caption>Metal staircase with a black railing</image:caption>
+      <image:caption>Exterior metal staircase with a black vertical-bar railing, running along the building wall up to the flat roof.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-building-under-construction.jpg</image:loc>
@@ -499,6 +559,11 @@
       <image:caption>Black metal staircase with glass railing mounts.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-central-spine-staircase-wooden-treads.jpg</image:loc>
+      <image:title>Central-spine staircase with wooden treads</image:title>
+      <image:caption>Two-flight staircase on a single steel central spine with wooden treads, in a white interior.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-central-spine-floating-step-staircase.jpg</image:loc>
       <image:title>Staircase with a central spine and floating steps</image:title>
       <image:caption>Black metal staircase with steps fixed to a single central spine for wooden steps.</image:caption>
@@ -517,6 +582,21 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>Metal staircase with horizontal-bar railing in an interior</image:title>
       <image:caption>Black metal staircase with open treads and a railing of horizontal bars.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
+      <image:title>Steel staircase with wooden treads and a handrail</image:title>
+      <image:caption>Straight single-flight staircase with a black steel stringer, wooden treads and a simple steel handrail.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-cantilever-staircase-wooden-treads.jpg</image:loc>
+      <image:title>Cantilever staircase with wooden treads</image:title>
+      <image:caption>Wall-mounted steel staircase with wooden treads in a double-height space with a large window.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-wooden-treads-horizontal-railing.jpg</image:loc>
+      <image:title>Staircase with wooden treads and a horizontal-bar railing</image:title>
+      <image:caption>Multi-flight steel staircase with wooden treads and a black horizontal-bar railing, seen from above.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-finished-black-spiral-staircase.jpg</image:loc>
@@ -569,6 +649,11 @@
       <image:caption>Black metal balcony railing with vertical bars and double horizontal rails, on a covered balcony.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-french-balcony-steel-railings.jpg</image:loc>
+      <image:title>Steel railings for French balconies</image:title>
+      <image:caption>Black steel railings for French balconies with vertical bars, on the same house as the balcony railing.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-church-wrought-iron-gate-brick-arch.jpg</image:loc>
       <image:title>Wrought-iron church gate set in a brick arch</image:title>
       <image:caption>Church gate made with hand-forged ornaments: a two-leaf gate set in a red brick arch, with scrolls and spear-shaped tips.</image:caption>
@@ -604,9 +689,24 @@
       <image:caption>Grey metal pivot door with a flush surface, horizontal panel lines and a metal frame.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-door.jpg</image:loc>
+      <image:title>Steel-and-glass partition with a door</image:title>
+      <image:caption>Partition with a door built from a slim black steel frame and clear glass, in an industrial style.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-open-door.jpg</image:loc>
+      <image:title>Steel-and-glass partition with a door</image:title>
+      <image:caption>Partition with a door built from a slim black steel frame and clear glass, in an industrial style.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-window-black-frame-wooden-slat-shutters.jpg</image:loc>
       <image:title>Window with wooden slat shutters in a black frame</image:title>
       <image:caption>Window in a black metal frame with shutters made of vertical wooden slats, one of which is open.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-door-wooden-slats.jpg</image:loc>
+      <image:title>Steel door clad with wooden slats</image:title>
+      <image:caption>Entrance steel door faced with vertical wooden slats, next to a stone wall.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-metal-barbecue-grill-hood.jpg</image:loc>
@@ -619,6 +719,16 @@
       <image:caption>Large black metal barbecue grill with a hood and chimney, two grates and a pull-out drawer.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-grill-side-view.jpg</image:loc>
+      <image:title>Black metal barbecue grill with hood and two grates</image:title>
+      <image:caption>Large black metal barbecue grill with a hood and chimney, two grates and a pull-out drawer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>Black steel dining table in an interior</image:title>
+      <image:caption>Long black steel dining table with arched cut-outs in its sides, installed in a house.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-table-patina-effect.jpg</image:loc>
       <image:title>Metal table with a patina effect</image:title>
       <image:caption>Large metal table with a patina effect, a smooth top and arched cut-outs in its sides, photographed outdoors.</image:caption>
@@ -627,6 +737,16 @@
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
       <image:title>Fireplace with a black metal frame in a tiled surround</image:title>
       <image:caption>Fireplace with a black metal frame set in a surround clad with light-coloured tiles, with small decorative objects on the mantel.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-pattern.jpg</image:loc>
+      <image:title>Two-leaf steel fireplace doors with an arched pattern</image:title>
+      <image:caption>Two-leaf black steel fireplace doors with a gothic-arch pattern and mesh, in a granite surround.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-side-view.jpg</image:loc>
+      <image:title>Two-leaf steel fireplace doors with an arched pattern</image:title>
+      <image:caption>Two-leaf black steel fireplace doors with a gothic-arch pattern and mesh, in a granite surround.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-spiral-staircase-3d-model.jpg</image:loc>
@@ -701,8 +821,8 @@
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-dark-brown-metal-gate-panels.jpg</image:loc>
-      <image:title>შავი ფერის ლითონის ჭიშკარი გაყოფილი პანელებით</image:title>
-      <image:caption>შავი ლითონის ჭიშკარი, რომლის ზედაპირი ჰორიზონტალური და ვერტიკალური გამყოფებით.</image:caption>
+      <image:title>ანთრაციტისფერი ლითონის ჭიშკარი გაყოფილი პანელებით</image:title>
+      <image:caption>ფართო ანთრაციტისფერი ლითონის ჭიშკარი, რომლის ზედაპირი ჰორიზონტალური და ვერტიკალური გამყოფებით პანელებადაა დაყოფილი.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-metal-fence-sections.jpg</image:loc>
@@ -768,7 +888,7 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-stair-projecting-from-wall.jpg</image:loc>
       <image:title>რკინის კიბე მოაჯირით</image:title>
-      <image:caption>ლითონის კიბე შავი მოაჯირით,</image:caption>
+      <image:caption>გარე ლითონის კიბე შავი ვერტიკალური მოაჯირით, რომელიც შენობის კედელს მიჰყვება და ბრტყელ სახურავზე ადის.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-building-under-construction.jpg</image:loc>
@@ -791,6 +911,11 @@
       <image:caption>შავი ლითონის კიბე მასიური გვერდითი კოჭით, ინტეგრირებული მინის სამაგრები მოაჯირისთვის.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-central-spine-staircase-wooden-treads.jpg</image:loc>
+      <image:title>კიბე ცენტრალური კოჭით და ხის საფეხურებით</image:title>
+      <image:caption>ორმარშიანი კიბე ერთ ცენტრალურ ლითონის კოჭზე, ხის საფეხურებით, თეთრ ინტერიერში.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-central-spine-floating-step-staircase.jpg</image:loc>
       <image:title>კიბე ცენტრალური კოჭით</image:title>
       <image:caption>შავი ლითონის კიბე, რომლის საფეხურები ერთ ცენტრალურ კოჭზეა დამაგრებული, ხის საფეხურებისთვის.</image:caption>
@@ -809,6 +934,21 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>ლითონის კიბე ჰორიზონტალური მოაჯირით ინტერიერში</image:title>
       <image:caption>შავი ლითონის კიბე ხის საფეხურებით და ჰორიზონტალური ღეროებისგან აწყობილი მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
+      <image:title>ლითონის კიბე ხის საფეხურებით და მოაჯირით</image:title>
+      <image:caption>სწორი ერთმარშიანი კიბე შავი ლითონის კოსოურით, ხის საფეხურებით და მარტივი ლითონის მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-cantilever-staircase-wooden-treads.jpg</image:loc>
+      <image:title>კონსოლური კიბე ხის საფეხურებით</image:title>
+      <image:caption>კედელზე დამაგრებული ლითონის კიბე ხის საფეხურებით, დიდი ფანჯრის მქონე ორსიმაღლიან სივრცეში.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-wooden-treads-horizontal-railing.jpg</image:loc>
+      <image:title>კიბე ხის საფეხურებით და ჰორიზონტალური მოაჯირით</image:title>
+      <image:caption>რამდენიმემარშიანი ლითონის კიბე ხის საფეხურებით და შავი ჰორიზონტალური მოაჯირით, ხედი ზემოდან.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-finished-black-spiral-staircase.jpg</image:loc>
@@ -866,6 +1006,11 @@
       <image:title>შავი ლითონის აივნის მოაჯირი</image:title>
       <image:caption>შავი ლითონის აივნის მოაჯირი ვერტიკალური ძელებით და ორმაგი ჰორიზონტალური სარტყლებით, სახურავიან აივანზე.</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-french-balcony-steel-railings.jpg</image:loc>
+      <image:title>ფრანგული აივნის ლითონის მოაჯირები</image:title>
+      <image:caption>შავი ლითონის მოაჯირები ფრანგული აივნებისთვის, ვერტიკალური ძელებით, იმავე სახლზე, სადაც აივნის მოაჯირი.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ironart.ge/namushevrebi/forjireba/</loc>
@@ -914,9 +1059,24 @@
       <image:caption>ნაცრისფერი ლითონის პივოტ კარი გლუვი ზედაპირით, ჰორიზონტალური ხაზებით და ლითონის ჩარჩოთი.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-door.jpg</image:loc>
+      <image:title>ლითონის და მინის ტიხარი კარით</image:title>
+      <image:caption>შავი ლითონის ჩარჩოთი და გამჭვირვალე მინით აწყობილი ტიხარი კარით, ინდუსტრიული სტილით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-open-door.jpg</image:loc>
+      <image:title>ლითონის და მინის ტიხარი კარით</image:title>
+      <image:caption>შავი ლითონის ჩარჩოთი და გამჭვირვალე მინით აწყობილი ტიხარი კარით, ინდუსტრიული სტილით.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-window-black-frame-wooden-slat-shutters.jpg</image:loc>
       <image:title>ფანჯარა ხის ლამელებიანი ფარებით შავ ჩარჩოში</image:title>
       <image:caption>ფანჯარა შავი ლითონის ჩარჩოთი. მას ხის ვერტიკალური ლამელებით აწყობილი ფარები აქვს, რომელთაგან ერთი ღიაა.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-door-wooden-slats.jpg</image:loc>
+      <image:title>ლითონის კარი ხის ლამელებით</image:title>
+      <image:caption>შესასვლელი ლითონის კარი, რომელიც ხის ვერტიკალური ლამელებითაა მოპირკეთებული, ქვის კედელთან.</image:caption>
     </image:image>
   </url>
   <url>
@@ -934,12 +1094,22 @@
       <image:title>შავი ლითონის მაყალი გუმბათით და ორი გისოსით</image:title>
       <image:caption>დიდი შავი ლითონის მაყალი გუმბათით და საკვამურით, ორი გისოსით და გამოსაწევი უჯრით.</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-grill-side-view.jpg</image:loc>
+      <image:title>შავი ლითონის მაყალი გუმბათით და ორი გისოსით</image:title>
+      <image:caption>დიდი შავი ლითონის მაყალი გუმბათით და საკვამურით, ორი გისოსით და გამოსაწევი უჯრით.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ironart.ge/namushevrebi/aveji-da-dekori/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/aveji-da-dekori/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/furniture-and-decor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/aveji-da-dekori/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>შავი ლითონის სასადილო მაგიდა ინტერიერში</image:title>
+      <image:caption>გრძელი შავი ლითონის სასადილო მაგიდა თაღისებური ამონაჭრებით გვერდებზე, დამონტაჟებული სახლში.</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-table-patina-effect.jpg</image:loc>
       <image:title>ლითონის მაგიდა პატინის ეფექტით</image:title>
@@ -955,6 +1125,16 @@
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
       <image:title>ბუხარი შავი ლითონის ჩარჩოთი, ფილით მოპირკეთებულ ნიშაში</image:title>
       <image:caption>ბუხარი შავი ლითონის ჩარჩოთი, ღია ფერის ფილებით მოპირკეთებულ ნიშაში. ზემოთ თაროზე მცირე დეკორატიული ნივთებია.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-pattern.jpg</image:loc>
+      <image:title>ბუხრის ორფრთიანი ლითონის კარი თაღოვანი ორნამენტით</image:title>
+      <image:caption>ბუხრის შავი ლითონის ორფრთიანი კარი გოთიკური თაღების ორნამენტით და ბადით, გრანიტის ჩარჩოში.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-side-view.jpg</image:loc>
+      <image:title>ბუხრის ორფრთიანი ლითონის კარი თაღოვანი ორნამენტით</image:title>
+      <image:caption>ბუხრის შავი ლითონის ორფრთიანი კარი გოთიკური თაღების ორნამენტით და ბადით, გრანიტის ჩარჩოში.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1035,8 +1215,8 @@
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-dark-brown-metal-gate-panels.jpg</image:loc>
-      <image:title>Dark brown metal gate with panelled surface</image:title>
-      <image:caption>Dark brown metal gate whose surface is divided into panels by horizontal and vertical dividers.</image:caption>
+      <image:title>Anthracite metal gate with panelled surface</image:title>
+      <image:caption>Wide anthracite metal gate whose surface is divided into panels by horizontal and vertical dividers.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-metal-fence-sections.jpg</image:loc>
@@ -1102,7 +1282,7 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-stair-projecting-from-wall.jpg</image:loc>
       <image:title>Metal stair with railing</image:title>
-      <image:caption>Metal staircase with a black railing</image:caption>
+      <image:caption>Exterior metal staircase with a black vertical-bar railing, running along the building wall up to the flat roof.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-building-under-construction.jpg</image:loc>
@@ -1125,6 +1305,11 @@
       <image:caption>Black metal staircase with glass railing mounts.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-central-spine-staircase-wooden-treads.jpg</image:loc>
+      <image:title>Central-spine staircase with wooden treads</image:title>
+      <image:caption>Two-flight staircase on a single steel central spine with wooden treads, in a white interior.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-central-spine-floating-step-staircase.jpg</image:loc>
       <image:title>Staircase with a central spine and floating steps</image:title>
       <image:caption>Black metal staircase with steps fixed to a single central spine for wooden steps.</image:caption>
@@ -1143,6 +1328,21 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>Metal staircase with horizontal-bar railing in an interior</image:title>
       <image:caption>Black metal staircase with open treads and a railing of horizontal bars.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
+      <image:title>Steel staircase with wooden treads and a handrail</image:title>
+      <image:caption>Straight single-flight staircase with a black steel stringer, wooden treads and a simple steel handrail.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-cantilever-staircase-wooden-treads.jpg</image:loc>
+      <image:title>Cantilever staircase with wooden treads</image:title>
+      <image:caption>Wall-mounted steel staircase with wooden treads in a double-height space with a large window.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-wooden-treads-horizontal-railing.jpg</image:loc>
+      <image:title>Staircase with wooden treads and a horizontal-bar railing</image:title>
+      <image:caption>Multi-flight steel staircase with wooden treads and a black horizontal-bar railing, seen from above.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-finished-black-spiral-staircase.jpg</image:loc>
@@ -1200,6 +1400,11 @@
       <image:title>Black metal balcony railing</image:title>
       <image:caption>Black metal balcony railing with vertical bars and double horizontal rails, on a covered balcony.</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-french-balcony-steel-railings.jpg</image:loc>
+      <image:title>Steel railings for French balconies</image:title>
+      <image:caption>Black steel railings for French balconies with vertical bars, on the same house as the balcony railing.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ironart.ge/en/work/forging/</loc>
@@ -1248,9 +1453,24 @@
       <image:caption>Grey metal pivot door with a flush surface, horizontal panel lines and a metal frame.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-door.jpg</image:loc>
+      <image:title>Steel-and-glass partition with a door</image:title>
+      <image:caption>Partition with a door built from a slim black steel frame and clear glass, in an industrial style.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-open-door.jpg</image:loc>
+      <image:title>Steel-and-glass partition with a door</image:title>
+      <image:caption>Partition with a door built from a slim black steel frame and clear glass, in an industrial style.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-window-black-frame-wooden-slat-shutters.jpg</image:loc>
       <image:title>Window with wooden slat shutters in a black frame</image:title>
       <image:caption>Window in a black metal frame with shutters made of vertical wooden slats, one of which is open.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-door-wooden-slats.jpg</image:loc>
+      <image:title>Steel door clad with wooden slats</image:title>
+      <image:caption>Entrance steel door faced with vertical wooden slats, next to a stone wall.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1268,12 +1488,22 @@
       <image:title>Black metal barbecue grill with hood and two grates</image:title>
       <image:caption>Large black metal barbecue grill with a hood and chimney, two grates and a pull-out drawer.</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-grill-side-view.jpg</image:loc>
+      <image:title>Black metal barbecue grill with hood and two grates</image:title>
+      <image:caption>Large black metal barbecue grill with a hood and chimney, two grates and a pull-out drawer.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ironart.ge/en/work/furniture-and-decor/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/aveji-da-dekori/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/furniture-and-decor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/aveji-da-dekori/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>Black steel dining table in an interior</image:title>
+      <image:caption>Long black steel dining table with arched cut-outs in its sides, installed in a house.</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-table-patina-effect.jpg</image:loc>
       <image:title>Metal table with a patina effect</image:title>
@@ -1289,6 +1519,16 @@
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
       <image:title>Fireplace with a black metal frame in a tiled surround</image:title>
       <image:caption>Fireplace with a black metal frame set in a surround clad with light-coloured tiles, with small decorative objects on the mantel.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-pattern.jpg</image:loc>
+      <image:title>Two-leaf steel fireplace doors with an arched pattern</image:title>
+      <image:caption>Two-leaf black steel fireplace doors with a gothic-arch pattern and mesh, in a granite surround.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-side-view.jpg</image:loc>
+      <image:title>Two-leaf steel fireplace doors with an arched pattern</image:title>
+      <image:caption>Two-leaf black steel fireplace doors with a gothic-arch pattern and mesh, in a granite surround.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1405,8 +1645,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/muqi-yavisferi-chishkari-panelebit/"/>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-dark-brown-metal-gate-panels.jpg</image:loc>
-      <image:title>შავი ფერის ლითონის ჭიშკარი გაყოფილი პანელებით</image:title>
-      <image:caption>შავი ლითონის ჭიშკარი, რომლის ზედაპირი ჰორიზონტალური და ვერტიკალური გამყოფებით.</image:caption>
+      <image:title>ანთრაციტისფერი ლითონის ჭიშკარი გაყოფილი პანელებით</image:title>
+      <image:caption>ფართო ანთრაციტისფერი ლითონის ჭიშკარი, რომლის ზედაპირი ჰორიზონტალური და ვერტიკალური გამყოფებით პანელებადაა დაყოფილი.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1538,7 +1778,7 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-stair-projecting-from-wall.jpg</image:loc>
       <image:title>რკინის კიბე მოაჯირით</image:title>
-      <image:caption>ლითონის კიბე შავი მოაჯირით,</image:caption>
+      <image:caption>გარე ლითონის კიბე შავი ვერტიკალური მოაჯირით, რომელიც შენობის კედელს მიჰყვება და ბრტყელ სახურავზე ადის.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1586,6 +1826,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/photo/kibe-centraluri-kojit-khis-safekhurebit/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-centraluri-kojit-khis-safekhurebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/central-spine-staircase-wooden-treads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-centraluri-kojit-khis-safekhurebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-central-spine-staircase-wooden-treads.jpg</image:loc>
+      <image:title>კიბე ცენტრალური კოჭით და ხის საფეხურებით</image:title>
+      <image:caption>ორმარშიანი კიბე ერთ ცენტრალურ ლითონის კოჭზე, ხის საფეხურებით, თეთრ ინტერიერში.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/photo/kibe-centraluri-kojit/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-centraluri-kojit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/central-spine-floating-step-staircase/"/>
@@ -1627,6 +1878,39 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>ლითონის კიბე ჰორიზონტალური მოაჯირით ინტერიერში</image:title>
       <image:caption>შავი ლითონის კიბე ხის საფეხურებით და ჰორიზონტალური ღეროებისგან აწყობილი მოაჯირით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/lithonis-kibe-khis-safekhurebit/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-kibe-khis-safekhurebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-staircase-wooden-treads-handrail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-kibe-khis-safekhurebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
+      <image:title>ლითონის კიბე ხის საფეხურებით და მოაჯირით</image:title>
+      <image:caption>სწორი ერთმარშიანი კიბე შავი ლითონის კოსოურით, ხის საფეხურებით და მარტივი ლითონის მოაჯირით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/konsoluri-kibe-khis-safekhurebit/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/konsoluri-kibe-khis-safekhurebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/cantilever-staircase-wooden-treads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/konsoluri-kibe-khis-safekhurebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-cantilever-staircase-wooden-treads.jpg</image:loc>
+      <image:title>კონსოლური კიბე ხის საფეხურებით</image:title>
+      <image:caption>კედელზე დამაგრებული ლითონის კიბე ხის საფეხურებით, დიდი ფანჯრის მქონე ორსიმაღლიან სივრცეში.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/kibe-khis-safekhurebit-horizontaluri-moajiri/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-khis-safekhurebit-horizontaluri-moajiri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/staircase-wooden-treads-horizontal-railing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-khis-safekhurebit-horizontaluri-moajiri/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-wooden-treads-horizontal-railing.jpg</image:loc>
+      <image:title>კიბე ხის საფეხურებით და ჰორიზონტალური მოაჯირით</image:title>
+      <image:caption>რამდენიმემარშიანი ლითონის კიბე ხის საფეხურებით და შავი ჰორიზონტალური მოაჯირით, ხედი ზემოდან.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1740,6 +2024,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/photo/franguli-aivnis-moajirebi/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/franguli-aivnis-moajirebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/french-balcony-steel-railings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/franguli-aivnis-moajirebi/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-french-balcony-steel-railings.jpg</image:loc>
+      <image:title>ფრანგული აივნის ლითონის მოაჯირები</image:title>
+      <image:caption>შავი ლითონის მოაჯირები ფრანგული აივნებისთვის, ვერტიკალური ძელებით, იმავე სახლზე, სადაც აივნის მოაჯირი.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/photo/eklesiis-chedura-chishkari-agurit-taghshi/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/eklesiis-chedura-chishkari-agurit-taghshi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/church-wrought-iron-gate-brick-arch/"/>
@@ -1817,6 +2112,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/photo/lithonis-da-minis-tikhari/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-da-minis-tikhari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-glass-partition-door/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-da-minis-tikhari/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-door.jpg</image:loc>
+      <image:title>ლითონის და მინის ტიხარი კარით</image:title>
+      <image:caption>შავი ლითონის ჩარჩოთი და გამჭვირვალე მინით აწყობილი ტიხარი კარით, ინდუსტრიული სტილით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/lithonis-da-minis-tikhari-kari/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-da-minis-tikhari-kari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-glass-partition-open-door/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-da-minis-tikhari-kari/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-open-door.jpg</image:loc>
+      <image:title>ლითონის და მინის ტიხარი კარით</image:title>
+      <image:caption>შავი ლითონის ჩარჩოთი და გამჭვირვალე მინით აწყობილი ტიხარი კარით, ინდუსტრიული სტილით.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/photo/fanjara-khis-lamelebit/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/fanjara-khis-lamelebit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/window-black-frame-wooden-slat-shutters/"/>
@@ -1825,6 +2142,17 @@
       <image:loc>https://ironart.ge/img/ironart-window-black-frame-wooden-slat-shutters.jpg</image:loc>
       <image:title>ფანჯარა ხის ლამელებიანი ფარებით შავ ჩარჩოში</image:title>
       <image:caption>ფანჯარა შავი ლითონის ჩარჩოთი. მას ხის ვერტიკალური ლამელებით აწყობილი ფარები აქვს, რომელთაგან ერთი ღიაა.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/lithonis-kari-khis-lamelebit/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-kari-khis-lamelebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-door-wooden-slats/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-kari-khis-lamelebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-door-wooden-slats.jpg</image:loc>
+      <image:title>ლითონის კარი ხის ლამელებით</image:title>
+      <image:caption>შესასვლელი ლითონის კარი, რომელიც ხის ვერტიკალური ლამელებითაა მოპირკეთებული, ქვის კედელთან.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1850,6 +2178,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/photo/shavi-maqali-gverdidan/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-maqali-gverdidan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-metal-grill-side-view/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-maqali-gverdidan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-grill-side-view.jpg</image:loc>
+      <image:title>შავი ლითონის მაყალი გუმბათით და ორი გისოსით</image:title>
+      <image:caption>დიდი შავი ლითონის მაყალი გუმბათით და საკვამურით, ორი გისოსით და გამოსაწევი უჯრით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/shavi-lithonis-sasadilo-magida/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-lithonis-sasadilo-magida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-steel-dining-table-interior/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-lithonis-sasadilo-magida/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>შავი ლითონის სასადილო მაგიდა ინტერიერში</image:title>
+      <image:caption>გრძელი შავი ლითონის სასადილო მაგიდა თაღისებური ამონაჭრებით გვერდებზე, დამონტაჟებული სახლში.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/photo/lithonis-magida-patinis-efektit/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-magida-patinis-efektit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/metal-table-patina-effect/"/>
@@ -1869,6 +2219,28 @@
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
       <image:title>ბუხარი შავი ლითონის ჩარჩოთი, ფილით მოპირკეთებულ ნიშაში</image:title>
       <image:caption>ბუხარი შავი ლითონის ჩარჩოთი, ღია ფერის ფილებით მოპირკეთებულ ნიშაში. ზემოთ თაროზე მცირე დეკორატიული ნივთებია.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/fireplace-doors-gothic-arch-pattern/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-pattern.jpg</image:loc>
+      <image:title>ბუხრის ორფრთიანი ლითონის კარი თაღოვანი ორნამენტით</image:title>
+      <image:caption>ბუხრის შავი ლითონის ორფრთიანი კარი გოთიკური თაღების ორნამენტით და ბადით, გრანიტის ჩარჩოში.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit-gverdidan/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit-gverdidan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/fireplace-doors-gothic-arch-side-view/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit-gverdidan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-side-view.jpg</image:loc>
+      <image:title>ბუხრის ორფრთიანი ლითონის კარი თაღოვანი ორნამენტით</image:title>
+      <image:caption>ბუხრის შავი ლითონის ორფრთიანი კარი გოთიკური თაღების ორნამენტით და ბადით, გრანიტის ჩარჩოში.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2021,8 +2393,8 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/muqi-yavisferi-chishkari-panelebit/"/>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-dark-brown-metal-gate-panels.jpg</image:loc>
-      <image:title>Dark brown metal gate with panelled surface</image:title>
-      <image:caption>Dark brown metal gate whose surface is divided into panels by horizontal and vertical dividers.</image:caption>
+      <image:title>Anthracite metal gate with panelled surface</image:title>
+      <image:caption>Wide anthracite metal gate whose surface is divided into panels by horizontal and vertical dividers.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2154,7 +2526,7 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-stair-projecting-from-wall.jpg</image:loc>
       <image:title>Metal stair with railing</image:title>
-      <image:caption>Metal staircase with a black railing</image:caption>
+      <image:caption>Exterior metal staircase with a black vertical-bar railing, running along the building wall up to the flat roof.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2202,6 +2574,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/en/photo/central-spine-staircase-wooden-treads/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-centraluri-kojit-khis-safekhurebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/central-spine-staircase-wooden-treads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-centraluri-kojit-khis-safekhurebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-central-spine-staircase-wooden-treads.jpg</image:loc>
+      <image:title>Central-spine staircase with wooden treads</image:title>
+      <image:caption>Two-flight staircase on a single steel central spine with wooden treads, in a white interior.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/en/photo/central-spine-floating-step-staircase/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-centraluri-kojit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/central-spine-floating-step-staircase/"/>
@@ -2243,6 +2626,39 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>Metal staircase with horizontal-bar railing in an interior</image:title>
       <image:caption>Black metal staircase with open treads and a railing of horizontal bars.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/steel-staircase-wooden-treads-handrail/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-kibe-khis-safekhurebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-staircase-wooden-treads-handrail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-kibe-khis-safekhurebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
+      <image:title>Steel staircase with wooden treads and a handrail</image:title>
+      <image:caption>Straight single-flight staircase with a black steel stringer, wooden treads and a simple steel handrail.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/cantilever-staircase-wooden-treads/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/konsoluri-kibe-khis-safekhurebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/cantilever-staircase-wooden-treads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/konsoluri-kibe-khis-safekhurebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-cantilever-staircase-wooden-treads.jpg</image:loc>
+      <image:title>Cantilever staircase with wooden treads</image:title>
+      <image:caption>Wall-mounted steel staircase with wooden treads in a double-height space with a large window.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/staircase-wooden-treads-horizontal-railing/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-khis-safekhurebit-horizontaluri-moajiri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/staircase-wooden-treads-horizontal-railing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-khis-safekhurebit-horizontaluri-moajiri/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-wooden-treads-horizontal-railing.jpg</image:loc>
+      <image:title>Staircase with wooden treads and a horizontal-bar railing</image:title>
+      <image:caption>Multi-flight steel staircase with wooden treads and a black horizontal-bar railing, seen from above.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2356,6 +2772,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/en/photo/french-balcony-steel-railings/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/franguli-aivnis-moajirebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/french-balcony-steel-railings/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/franguli-aivnis-moajirebi/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-french-balcony-steel-railings.jpg</image:loc>
+      <image:title>Steel railings for French balconies</image:title>
+      <image:caption>Black steel railings for French balconies with vertical bars, on the same house as the balcony railing.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/en/photo/church-wrought-iron-gate-brick-arch/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/eklesiis-chedura-chishkari-agurit-taghshi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/church-wrought-iron-gate-brick-arch/"/>
@@ -2433,6 +2860,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/en/photo/steel-glass-partition-door/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-da-minis-tikhari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-glass-partition-door/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-da-minis-tikhari/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-door.jpg</image:loc>
+      <image:title>Steel-and-glass partition with a door</image:title>
+      <image:caption>Partition with a door built from a slim black steel frame and clear glass, in an industrial style.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/steel-glass-partition-open-door/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-da-minis-tikhari-kari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-glass-partition-open-door/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-da-minis-tikhari-kari/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-glass-partition-open-door.jpg</image:loc>
+      <image:title>Steel-and-glass partition with a door</image:title>
+      <image:caption>Partition with a door built from a slim black steel frame and clear glass, in an industrial style.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/en/photo/window-black-frame-wooden-slat-shutters/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/fanjara-khis-lamelebit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/window-black-frame-wooden-slat-shutters/"/>
@@ -2441,6 +2890,17 @@
       <image:loc>https://ironart.ge/img/ironart-window-black-frame-wooden-slat-shutters.jpg</image:loc>
       <image:title>Window with wooden slat shutters in a black frame</image:title>
       <image:caption>Window in a black metal frame with shutters made of vertical wooden slats, one of which is open.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/steel-door-wooden-slats/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-kari-khis-lamelebit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/steel-door-wooden-slats/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/lithonis-kari-khis-lamelebit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-steel-door-wooden-slats.jpg</image:loc>
+      <image:title>Steel door clad with wooden slats</image:title>
+      <image:caption>Entrance steel door faced with vertical wooden slats, next to a stone wall.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2466,6 +2926,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/en/photo/black-metal-grill-side-view/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-maqali-gverdidan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-metal-grill-side-view/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-maqali-gverdidan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-grill-side-view.jpg</image:loc>
+      <image:title>Black metal barbecue grill with hood and two grates</image:title>
+      <image:caption>Large black metal barbecue grill with a hood and chimney, two grates and a pull-out drawer.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/black-steel-dining-table-interior/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-lithonis-sasadilo-magida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-steel-dining-table-interior/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-lithonis-sasadilo-magida/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-dining-table-interior.jpg</image:loc>
+      <image:title>Black steel dining table in an interior</image:title>
+      <image:caption>Long black steel dining table with arched cut-outs in its sides, installed in a house.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ironart.ge/en/photo/metal-table-patina-effect/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-magida-patinis-efektit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/metal-table-patina-effect/"/>
@@ -2485,6 +2967,28 @@
       <image:loc>https://ironart.ge/img/ironart-fireplace-black-metal-frame-tiled-surround.jpg</image:loc>
       <image:title>Fireplace with a black metal frame in a tiled surround</image:title>
       <image:caption>Fireplace with a black metal frame set in a surround clad with light-coloured tiles, with small decorative objects on the mantel.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/fireplace-doors-gothic-arch-pattern/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/fireplace-doors-gothic-arch-pattern/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-pattern.jpg</image:loc>
+      <image:title>Two-leaf steel fireplace doors with an arched pattern</image:title>
+      <image:caption>Two-leaf black steel fireplace doors with a gothic-arch pattern and mesh, in a granite surround.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/fireplace-doors-gothic-arch-side-view/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit-gverdidan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/fireplace-doors-gothic-arch-side-view/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/bukhris-kari-taghovani-ornamentit-gverdidan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-fireplace-doors-gothic-arch-side-view.jpg</image:loc>
+      <image:title>Two-leaf steel fireplace doors with an arched pattern</image:title>
+      <image:caption>Two-leaf black steel fireplace doors with a gothic-arch pattern and mesh, in a granite surround.</image:caption>
     </image:image>
   </url>
   <url>
