@@ -139,7 +139,7 @@ for (const u of Object.keys(byUrl).filter(u => /\/photo\/[^/]+\/$/.test(u))) {
     if (!strip.includes(u) || !pn || !nn || !strip.includes(new URL(pn, u).href) || !strip.includes(new URL(nn, u).href)) { bad++; console.log(`  photo arrows leave the work's photos on ${u}`); }
   } else if (!pn || !nn || pn !== pp || nn !== np) { bad++; console.log(`  photo arrows differ from pager on ${u}`); }
 }
-// photo pager: following rel="next" on the ka pages visits every work once (its first photo) and returns to the start;
+// photo pager: following rel="next" on the ka pages goes round closed loops of works (each work once);
 // every photo page is reachable from its work's strip
 const photoPages = Object.keys(byUrl).filter(u => /^https?:\/\/[^/]+\/photo\/[^/]+\/$/.test(u));
 const isCover = u => { const st = stripOf(u, fs.readFileSync(byUrl[u], 'utf8')); return !st || st[0] === u; };
@@ -147,9 +147,14 @@ const covers = photoPages.filter(isCover);
 const nextOf = u => { const h = fs.readFileSync(byUrl[u], 'utf8'); const m = h.match(/<a class="nx" href="([^"]+)" rel="next"/); return m && new URL(m[1], u).href; };
 const prevOf = u => { const h = fs.readFileSync(byUrl[u], 'utf8'); const m = h.match(/<a href="([^"]+)" rel="prev"/); return m && new URL(m[1], u).href; };
 {
-  const start = covers[0]; const visited = new Set(); let u = start;
-  while (u && !visited.has(u)) { visited.add(u); const n = nextOf(u); if (!n || prevOf(n) !== u) { bad++; console.log(`  pager not reciprocal at ${u}`); break; } u = n; }
-  if (visited.size !== covers.length || u !== start) { bad++; console.log(`  pager chain visits ${visited.size}/${covers.length} works`); }
+  // works form closed pager loops (real work, and 3D visualisations on their own); together they cover every work once
+  const visited = new Set();
+  for (const start of covers) {
+    if (visited.has(start)) continue;
+    let u = start;
+    do { if (visited.has(u)) { bad++; console.log(`  pager loops overlap at ${u}`); break; } visited.add(u); const n = nextOf(u); if (!n || prevOf(n) !== u) { bad++; console.log(`  pager not reciprocal at ${u}`); break; } u = n; } while (u !== start);
+  }
+  if (visited.size !== covers.length) { bad++; console.log(`  pager loops visit ${visited.size}/${covers.length} works`); }
   const lost = photoPages.filter(x => !reached.has(x));
   if (lost.length) { bad++; console.log(`  photo pages not linked from any work: ${lost.length}`); }
 }

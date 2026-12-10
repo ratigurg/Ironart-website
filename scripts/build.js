@@ -77,7 +77,11 @@ for (const p of photosInCatOrder) (groupPhotos[groupKey(p)] ||= []).push(p);
 for (const g of Object.values(groupPhotos)) g.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
 const siblingsOf = p => groupPhotos[groupKey(p)];
 const worksOnly = list => list.filter(p => siblingsOf(p)[0] === p);
-const worksInCatOrder = worksOnly(photosInCatOrder);
+// 3D visualisations have their own category page but are not mixed into "all work" or the works pager
+const is3d = p => p.category === '3d';
+const realWorkPhotos = photosInCatOrder.filter(p => !is3d(p));
+const worksInCatOrder = worksOnly(realWorkPhotos);
+const works3d = worksOnly(photosInCatOrder.filter(is3d));
 const byFile = Object.fromEntries(photos.map(p => [p.file, p]));
 
 // ---------- templates ----------
@@ -342,10 +346,10 @@ function buildWork(lang) {
   const s = STR[lang];
   const altDirs = { ka: dirs.work('ka'), en: dirs.work('en') };
   const trail = [[s.crumbHome, dirs.home(lang)], [s.crumbWork, dir]];
-  const main = listingMain(lang, dir, { h1: s.workH1, intro: s.workIntro, activeId: 'all', list: photosInCatOrder, trail });
+  const main = listingMain(lang, dir, { h1: s.workH1, intro: s.workIntro, activeId: 'all', list: realWorkPhotos, trail });
   const brand = s.brand;
   write(dir, page({ lang, dir, altDirs, title: `${s.workH1} | ${brand}`, description: trunc(s.workIntro), main,
-    og: ogOf(featured[0], lang), ld: [collectionLd(lang, dir, s.workH1, trunc(s.workIntro), photosInCatOrder), crumbLd(trail)] }));
+    og: ogOf(featured[0], lang), ld: [collectionLd(lang, dir, s.workH1, trunc(s.workIntro), realWorkPhotos), crumbLd(trail)] }));
 }
 
 function buildCategory(lang, c) {
@@ -375,10 +379,11 @@ function buildPhoto(lang, p) {
   const si = sib.indexOf(p);
   const work = sib[0];
   // pager (below): previous / next work across the site in category order
-  const wi = worksInCatOrder.indexOf(work);
-  const wn = worksInCatOrder.length;
-  const prev = worksInCatOrder[(wi - 1 + wn) % wn];
-  const next = worksInCatOrder[(wi + 1) % wn];
+  const chain = is3d(p) ? works3d : worksInCatOrder;
+  const wi = chain.indexOf(work);
+  const wn = chain.length;
+  const prev = chain[(wi - 1 + wn) % wn];
+  const next = chain[(wi + 1) % wn];
   // arrows on the image: through this work's photos when it has several, otherwise to the previous / next work
   const iprev = sib.length > 1 ? sib[(si - 1 + sib.length) % sib.length] : prev;
   const inext = sib.length > 1 ? sib[(si + 1) % sib.length] : next;
