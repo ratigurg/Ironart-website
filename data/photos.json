@@ -95,11 +95,17 @@
    "desc_en":"Exterior metal staircase with several flights and landings beside a building façade, photographed at night from below.",
    "slug_ka":"gare-lithonis-kibe-ramdenime-marshit","slug_en":"exterior-multi-flight-metal-staircase-night"},
 
-  {"file":"Images/selected/IMG_5509.jpg","category":"stairs","featured":false,
+  {"file":"Images/selected/mezzanine-stair-enhanced.jpg","category":"stairs","featured":false,"group":"steel-mezzanine",
    "title_ka":"ლითონის ანტრესოლი და კიბე","title_en":"Steel mezzanine and open-riser staircase",
-   "desc_ka":"ლითონის ანტრესოლი შავი ჩარჩოთი და კიბე რკინის საფეხურებით",
-   "desc_en":"Steel mezzanine with a black frame and an open-riser staircase beside it.",
+   "desc_ka":"ლითონის ანტრესოლი შავი ჩარჩოთი და ხის იატაკით, კიბე ცენტრალურ კოჭზე ლითონის საფეხურებით.",
+   "desc_en":"Steel mezzanine with a black frame and timber floor, and a central-spine staircase with steel treads.",
    "slug_ka":"lithonis-antresoli-da-kibe","slug_en":"steel-mezzanine-open-stair"},
+
+  {"file":"Images/selected/mezzanine-stair-below.jpg","category":"stairs","featured":false,"group":"steel-mezzanine",
+   "title_ka":"ანტრესოლის კიბე ქვემოდან","title_en":"Mezzanine staircase from below",
+   "desc_ka":"ცენტრალურ კოჭზე აწყობილი კიბე ლითონის საფეხურებით და ანტრესოლის ხის იატაკი, ქვემოდან.",
+   "desc_en":"Central-spine staircase with steel treads and the mezzanine's timber floor, seen from below.",
+   "slug_ka":"antresolis-kibe-qvemodan","slug_en":"mezzanine-staircase-from-below"},
 
   {"file":"Images/selected/checker-plate-stair-enhanced.jpg","category":"stairs","featured":false,
    "title_ka":"გარე კიბე ღარებიანი ლითონის საფეხურებით","title_en":"Exterior stair with checker-plate metal treads",

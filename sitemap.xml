@@ -180,7 +180,12 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-mezzanine-open-stair.jpg</image:loc>
       <image:title>ლითონის ანტრესოლი და კიბე</image:title>
-      <image:caption>ლითონის ანტრესოლი შავი ჩარჩოთი და კიბე რკინის საფეხურებით</image:caption>
+      <image:caption>ლითონის ანტრესოლი შავი ჩარჩოთი და ხის იატაკით, კიბე ცენტრალურ კოჭზე ლითონის საფეხურებით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-mezzanine-staircase-from-below.jpg</image:loc>
+      <image:title>ანტრესოლის კიბე ქვემოდან</image:title>
+      <image:caption>ცენტრალურ კოჭზე აწყობილი კიბე ლითონის საფეხურებით და ანტრესოლის ხის იატაკი, ქვემოდან.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-checker-plate-treads.jpg</image:loc>
@@ -521,7 +526,12 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-mezzanine-open-stair.jpg</image:loc>
       <image:title>Steel mezzanine and open-riser staircase</image:title>
-      <image:caption>Steel mezzanine with a black frame and an open-riser staircase beside it.</image:caption>
+      <image:caption>Steel mezzanine with a black frame and timber floor, and a central-spine staircase with steel treads.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-mezzanine-staircase-from-below.jpg</image:loc>
+      <image:title>Mezzanine staircase from below</image:title>
+      <image:caption>Central-spine staircase with steel treads and the mezzanine's timber floor, seen from below.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-checker-plate-treads.jpg</image:loc>
@@ -868,7 +878,12 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-mezzanine-open-stair.jpg</image:loc>
       <image:title>ლითონის ანტრესოლი და კიბე</image:title>
-      <image:caption>ლითონის ანტრესოლი შავი ჩარჩოთი და კიბე რკინის საფეხურებით</image:caption>
+      <image:caption>ლითონის ანტრესოლი შავი ჩარჩოთი და ხის იატაკით, კიბე ცენტრალურ კოჭზე ლითონის საფეხურებით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-mezzanine-staircase-from-below.jpg</image:loc>
+      <image:title>ანტრესოლის კიბე ქვემოდან</image:title>
+      <image:caption>ცენტრალურ კოჭზე აწყობილი კიბე ლითონის საფეხურებით და ანტრესოლის ხის იატაკი, ქვემოდან.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-checker-plate-treads.jpg</image:loc>
@@ -1257,7 +1272,12 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-mezzanine-open-stair.jpg</image:loc>
       <image:title>Steel mezzanine and open-riser staircase</image:title>
-      <image:caption>Steel mezzanine with a black frame and an open-riser staircase beside it.</image:caption>
+      <image:caption>Steel mezzanine with a black frame and timber floor, and a central-spine staircase with steel treads.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-mezzanine-staircase-from-below.jpg</image:loc>
+      <image:title>Mezzanine staircase from below</image:title>
+      <image:caption>Central-spine staircase with steel treads and the mezzanine's timber floor, seen from below.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-exterior-stair-checker-plate-treads.jpg</image:loc>
@@ -1736,7 +1756,18 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-mezzanine-open-stair.jpg</image:loc>
       <image:title>ლითონის ანტრესოლი და კიბე</image:title>
-      <image:caption>ლითონის ანტრესოლი შავი ჩარჩოთი და კიბე რკინის საფეხურებით</image:caption>
+      <image:caption>ლითონის ანტრესოლი შავი ჩარჩოთი და ხის იატაკით, კიბე ცენტრალურ კოჭზე ლითონის საფეხურებით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/antresolis-kibe-qvemodan/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/antresolis-kibe-qvemodan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/mezzanine-staircase-from-below/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/antresolis-kibe-qvemodan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-mezzanine-staircase-from-below.jpg</image:loc>
+      <image:title>ანტრესოლის კიბე ქვემოდან</image:title>
+      <image:caption>ცენტრალურ კოჭზე აწყობილი კიბე ლითონის საფეხურებით და ანტრესოლის ხის იატაკი, ქვემოდან.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2473,7 +2504,18 @@
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-mezzanine-open-stair.jpg</image:loc>
       <image:title>Steel mezzanine and open-riser staircase</image:title>
-      <image:caption>Steel mezzanine with a black frame and an open-riser staircase beside it.</image:caption>
+      <image:caption>Steel mezzanine with a black frame and timber floor, and a central-spine staircase with steel treads.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/mezzanine-staircase-from-below/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/antresolis-kibe-qvemodan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/mezzanine-staircase-from-below/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/antresolis-kibe-qvemodan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-mezzanine-staircase-from-below.jpg</image:loc>
+      <image:title>Mezzanine staircase from below</image:title>
+      <image:caption>Central-spine staircase with steel treads and the mezzanine's timber floor, seen from below.</image:caption>
     </image:image>
   </url>
   <url>
