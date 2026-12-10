@@ -137,17 +137,11 @@
   "tw": 600,
   "th": 750
  },
- "central-spine-staircase-wooden-treads": {
+ "central-spine-floating-step-staircase": {
   "w": 1200,
   "h": 1600,
   "tw": 600,
   "th": 800
- },
- "central-spine-floating-step-staircase": {
-  "w": 1200,
-  "h": 1500,
-  "tw": 600,
-  "th": 750
  },
  "central-spine-stair-steps-detail": {
   "w": 1200,
