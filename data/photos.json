@@ -191,6 +191,24 @@
    "desc_en":"Black steel winding staircase with checker-plate treads around a central post.",
    "slug_ka":"khveuli-kibe-aguris-interiershi","slug_en":"winding-steel-stair-brick-interior"},
 
+  {"file":"Images/selected/plate-stair-10mm-side.jpg","category":"stairs","featured":false,"group":"plate-stair-10mm",
+   "title_ka":"კიბე 10 მმ ფოლადის ფურცლისგან","title_en":"Staircase made of 10 mm steel plate",
+   "desc_ka":"გარე კიბე მასიური 10 მმ ფოლადის ფურცლისგან: მოხრილი საფეხურები და ფურცლის კოსოურები, ერთიანი მონოლითური ფორმით.",
+   "desc_en":"Exterior staircase made of solid 10 mm steel plate: folded treads and plate stringers forming one monolithic piece.",
+   "slug_ka":"kibe-10mm-poladis-purtslisgan","slug_en":"staircase-10mm-steel-plate"},
+
+  {"file":"Images/selected/plate-stair-10mm-front.jpg","category":"stairs","featured":false,"group":"plate-stair-10mm",
+   "title_ka":"10 მმ ფოლადის კიბე წინიდან","title_en":"10 mm steel plate staircase, front view",
+   "desc_ka":"იგივე კიბე წინიდან: 10 მმ ფოლადის ფურცლის საფეხურები და კოსოურები.",
+   "desc_en":"The same staircase from the front: treads and stringers of 10 mm steel plate.",
+   "slug_ka":"10mm-poladis-kibe-tsinidan","slug_en":"10mm-steel-plate-staircase-front"},
+
+  {"file":"Images/selected/plate-stair-10mm-top.jpg","category":"stairs","featured":false,"group":"plate-stair-10mm",
+   "title_ka":"10 მმ ფოლადის კიბე ზემოდან","title_en":"10 mm steel plate staircase from above",
+   "desc_ka":"იგივე კიბე ზემოდან: ჩანს 10 მმ ფოლადის ფურცლისგან მოხრილი საფეხურები.",
+   "desc_en":"The same staircase from above, showing the treads folded from 10 mm steel plate.",
+   "slug_ka":"10mm-poladis-kibe-zemodan","slug_en":"10mm-steel-plate-staircase-from-above"},
+
   {"file":"Images/selected/IMG_9982.jpg","category":"stairs","featured":false,"group":"outdoor-two-flight-stair",
    "title_ka":"შავი ლითონის გარე კიბე ორი მარშით","title_en":"Black metal two-flight outdoor staircase",
    "desc_ka":"შავი ლითონის გარე კიბე ორი მარშით, ბადისებრი საფეხურებით და ვერტიკალური მოაჯირით, საყრდენ კედელთან.",

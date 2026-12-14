@@ -191,6 +191,24 @@
   "tw": 600,
   "th": 800
  },
+ "staircase-10mm-steel-plate": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
+ },
+ "10mm-steel-plate-staircase-front": {
+  "w": 1200,
+  "h": 1600,
+  "tw": 600,
+  "th": 800
+ },
+ "10mm-steel-plate-staircase-from-above": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
+ },
  "black-two-flight-outdoor-staircase": {
   "w": 1200,
   "h": 1600,
