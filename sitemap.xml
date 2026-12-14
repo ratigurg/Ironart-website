@@ -143,11 +143,6 @@
       <image:caption>გლუვი შავი ლითონის ღობე. დამუშავებულია გამჭვირვალე ლაქით.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
-      <image:title>გარე ლითონის კიბე</image:title>
-      <image:caption>პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-curved-white-stair-wooden-treads.jpg</image:loc>
       <image:title>თეთრი ლითონის მოაჯირი</image:title>
       <image:caption>მასიური 8მმ ლითონის მოაჯირი</image:caption>
@@ -258,11 +253,6 @@
       <image:caption>შავი ლითონის სპირალური კიბე მოხრილი მოაჯირით.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
-      <image:title>შავი ლითონის კიბე ბაქნით ბეტონის ეზოში</image:title>
-      <image:caption>ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-winding-steel-stair-brick-interior.jpg</image:loc>
       <image:title>ხვეული ლითონის კიბე აგურის ინტერიერში</image:title>
       <image:caption>შავი ლითონის ხვეული კიბე ღარებიანი საფეხურებით, ცენტრალური დგარის გარშემო.</image:caption>
@@ -276,6 +266,16 @@
       <image:loc>https://ironart.ge/img/ironart-black-outdoor-staircase-courtyard.jpg</image:loc>
       <image:title>შავი ლითონის გარე კიბე ეზოში</image:title>
       <image:caption>იგივე ორმარშიანი გარე კიბე ეზოდან, ზედა ტერასების მოაჯირებთან ერთად.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
+      <image:title>შავი ლითონის კიბე ბაქნით ბეტონის ეზოში</image:title>
+      <image:caption>ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
+      <image:title>გარე ლითონის კიბე</image:title>
+      <image:caption>პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-ornamental-stair-railing-flowing-curves.jpg</image:loc>
@@ -489,11 +489,6 @@
       <image:caption>Smooth black metal fence, finished with clear varnish.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
-      <image:title>Exterior metal stair beside a concrete wall with vertical-bar railing</image:title>
-      <image:caption>Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-curved-white-stair-wooden-treads.jpg</image:loc>
       <image:title>White metal railing</image:title>
       <image:caption>Solid 8 mm metal railing.</image:caption>
@@ -604,11 +599,6 @@
       <image:caption>Black metal spiral staircase with a curved handrail between two walls.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
-      <image:title>Black steel staircase with a landing in a concrete courtyard</image:title>
-      <image:caption>Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-winding-steel-stair-brick-interior.jpg</image:loc>
       <image:title>Winding steel staircase in a brick interior</image:title>
       <image:caption>Black steel winding staircase with checker-plate treads around a central post.</image:caption>
@@ -622,6 +612,16 @@
       <image:loc>https://ironart.ge/img/ironart-black-outdoor-staircase-courtyard.jpg</image:loc>
       <image:title>Black metal outdoor staircase in a courtyard</image:title>
       <image:caption>The same two-flight outdoor staircase seen from the courtyard, with the upper terrace railings.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
+      <image:title>Black steel staircase with a landing in a concrete courtyard</image:title>
+      <image:caption>Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
+      <image:title>Exterior metal stair beside a concrete wall with vertical-bar railing</image:title>
+      <image:caption>Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-black-ornamental-stair-railing-flowing-curves.jpg</image:loc>
@@ -841,11 +841,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/staircases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/kibeebi/"/>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
-      <image:title>გარე ლითონის კიბე</image:title>
-      <image:caption>პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-curved-white-stair-wooden-treads.jpg</image:loc>
       <image:title>თეთრი ლითონის მოაჯირი</image:title>
       <image:caption>მასიური 8მმ ლითონის მოაჯირი</image:caption>
@@ -956,11 +951,6 @@
       <image:caption>შავი ლითონის სპირალური კიბე მოხრილი მოაჯირით.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
-      <image:title>შავი ლითონის კიბე ბაქნით ბეტონის ეზოში</image:title>
-      <image:caption>ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-winding-steel-stair-brick-interior.jpg</image:loc>
       <image:title>ხვეული ლითონის კიბე აგურის ინტერიერში</image:title>
       <image:caption>შავი ლითონის ხვეული კიბე ღარებიანი საფეხურებით, ცენტრალური დგარის გარშემო.</image:caption>
@@ -974,6 +964,16 @@
       <image:loc>https://ironart.ge/img/ironart-black-outdoor-staircase-courtyard.jpg</image:loc>
       <image:title>შავი ლითონის გარე კიბე ეზოში</image:title>
       <image:caption>იგივე ორმარშიანი გარე კიბე ეზოდან, ზედა ტერასების მოაჯირებთან ერთად.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
+      <image:title>შავი ლითონის კიბე ბაქნით ბეტონის ეზოში</image:title>
+      <image:caption>ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
+      <image:title>გარე ლითონის კიბე</image:title>
+      <image:caption>პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1235,11 +1235,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/staircases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/kibeebi/"/>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
-      <image:title>Exterior metal stair beside a concrete wall with vertical-bar railing</image:title>
-      <image:caption>Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-curved-white-stair-wooden-treads.jpg</image:loc>
       <image:title>White metal railing</image:title>
       <image:caption>Solid 8 mm metal railing.</image:caption>
@@ -1350,11 +1345,6 @@
       <image:caption>Black metal spiral staircase with a curved handrail between two walls.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
-      <image:title>Black steel staircase with a landing in a concrete courtyard</image:title>
-      <image:caption>Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-winding-steel-stair-brick-interior.jpg</image:loc>
       <image:title>Winding steel staircase in a brick interior</image:title>
       <image:caption>Black steel winding staircase with checker-plate treads around a central post.</image:caption>
@@ -1368,6 +1358,16 @@
       <image:loc>https://ironart.ge/img/ironart-black-outdoor-staircase-courtyard.jpg</image:loc>
       <image:title>Black metal outdoor staircase in a courtyard</image:title>
       <image:caption>The same two-flight outdoor staircase seen from the courtyard, with the upper terrace railings.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
+      <image:title>Black steel staircase with a landing in a concrete courtyard</image:title>
+      <image:caption>Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
+      <image:title>Exterior metal stair beside a concrete wall with vertical-bar railing</image:title>
+      <image:caption>Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1672,17 +1672,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/exterior-metal-stair-vertical-railing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
-      <image:title>გარე ლითონის კიბე</image:title>
-      <image:caption>პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ironart.ge/photo/tetri-mokhrili-kibe-khis-safekhurebit/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/tetri-mokhrili-kibe-khis-safekhurebit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/curved-white-stair-wooden-treads/"/>
@@ -1925,17 +1914,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-steel-stair-landing-concrete-courtyard/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
-      <image:title>შავი ლითონის კიბე ბაქნით ბეტონის ეზოში</image:title>
-      <image:caption>ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ironart.ge/photo/khveuli-kibe-aguris-interiershi/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/khveuli-kibe-aguris-interiershi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/winding-steel-stair-brick-interior/"/>
@@ -1966,6 +1944,28 @@
       <image:loc>https://ironart.ge/img/ironart-black-outdoor-staircase-courtyard.jpg</image:loc>
       <image:title>შავი ლითონის გარე კიბე ეზოში</image:title>
       <image:caption>იგივე ორმარშიანი გარე კიბე ეზოდან, ზედა ტერასების მოაჯირებთან ერთად.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-steel-stair-landing-concrete-courtyard/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
+      <image:title>შავი ლითონის კიბე ბაქნით ბეტონის ეზოში</image:title>
+      <image:caption>ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/exterior-metal-stair-vertical-railing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
+      <image:title>გარე ლითონის კიბე</image:title>
+      <image:caption>პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2420,17 +2420,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ironart.ge/en/photo/exterior-metal-stair-vertical-railing/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/exterior-metal-stair-vertical-railing/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
-      <image:title>Exterior metal stair beside a concrete wall with vertical-bar railing</image:title>
-      <image:caption>Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ironart.ge/en/photo/curved-white-stair-wooden-treads/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/tetri-mokhrili-kibe-khis-safekhurebit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/curved-white-stair-wooden-treads/"/>
@@ -2673,17 +2662,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ironart.ge/en/photo/black-steel-stair-landing-concrete-courtyard/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-steel-stair-landing-concrete-courtyard/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
-      <image:title>Black steel staircase with a landing in a concrete courtyard</image:title>
-      <image:caption>Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ironart.ge/en/photo/winding-steel-stair-brick-interior/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/khveuli-kibe-aguris-interiershi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/winding-steel-stair-brick-interior/"/>
@@ -2714,6 +2692,28 @@
       <image:loc>https://ironart.ge/img/ironart-black-outdoor-staircase-courtyard.jpg</image:loc>
       <image:title>Black metal outdoor staircase in a courtyard</image:title>
       <image:caption>The same two-flight outdoor staircase seen from the courtyard, with the upper terrace railings.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/black-steel-stair-landing-concrete-courtyard/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-steel-stair-landing-concrete-courtyard/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-kibe-baqnit-betonis-ezoshi/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-steel-stair-landing-concrete-courtyard.jpg</image:loc>
+      <image:title>Black steel staircase with a landing in a concrete courtyard</image:title>
+      <image:caption>Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/exterior-metal-stair-vertical-railing/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/exterior-metal-stair-vertical-railing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/gare-lithonis-kibe-vertikaluri-moajiri/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-exterior-metal-stair-vertical-railing.jpg</image:loc>
+      <image:title>Exterior metal stair beside a concrete wall with vertical-bar railing</image:title>
+      <image:caption>Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.</image:caption>
     </image:image>
   </url>
   <url>

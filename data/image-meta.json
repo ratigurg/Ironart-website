@@ -53,12 +53,6 @@
   "tw": 600,
   "th": 750
  },
- "exterior-metal-stair-vertical-railing": {
-  "w": 1200,
-  "h": 1500,
-  "tw": 600,
-  "th": 750
- },
  "curved-white-stair-wooden-treads": {
   "w": 1200,
   "h": 1500,
@@ -191,12 +185,6 @@
   "tw": 600,
   "th": 1066
  },
- "black-steel-stair-landing-concrete-courtyard": {
-  "w": 1448,
-  "h": 1086,
-  "tw": 600,
-  "th": 450
- },
  "winding-steel-stair-brick-interior": {
   "w": 1200,
   "h": 1600,
@@ -214,6 +202,18 @@
   "h": 1600,
   "tw": 600,
   "th": 800
+ },
+ "black-steel-stair-landing-concrete-courtyard": {
+  "w": 1448,
+  "h": 1086,
+  "tw": 600,
+  "th": 450
+ },
+ "exterior-metal-stair-vertical-railing": {
+  "w": 1200,
+  "h": 1500,
+  "tw": 600,
+  "th": 750
  },
  "black-ornamental-stair-railing-flowing-curves": {
   "w": 1600,

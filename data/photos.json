@@ -53,12 +53,6 @@
    "desc_en":"Smooth black metal fence, finished with clear varnish.",
    "slug_ka":"shavi-ghobe-kedlis-ganatebit-saghamo","slug_en":"black-fence-wall-lights-dusk"},
 
-  {"file":"Images/selected/IMG_0487.jpg","category":"stairs","featured":false,
-   "title_ka":"გარე ლითონის კიბე","title_en":"Exterior metal stair beside a concrete wall with vertical-bar railing",
-   "desc_ka":"პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.",
-   "desc_en":"Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.",
-   "slug_ka":"gare-lithonis-kibe-vertikaluri-moajiri","slug_en":"exterior-metal-stair-vertical-railing"},
-
   {"file":"Images/selected/IMG_0874.jpg","category":"stairs","featured":false,"group":"white-railing",
    "title_ka":"თეთრი ლითონის მოაჯირი","title_en":"White metal railing",
    "desc_ka":"მასიური 8მმ ლითონის მოაჯირი",
@@ -191,12 +185,6 @@
    "desc_en":"Black metal spiral staircase with a curved handrail between two walls.",
    "slug_ka":"dasrulebuli-spiraluri-kibe","slug_en":"finished-black-spiral-staircase"},
 
-  {"file":"Images/selected/stair-concrete-courtyard-landing.jpg","category":"stairs","featured":false,"group":"stair-concrete-courtyard",
-   "title_ka":"შავი ლითონის კიბე ბაქნით ბეტონის ეზოში","title_en":"Black steel staircase with a landing in a concrete courtyard",
-   "desc_ka":"ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.",
-   "desc_en":"Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.",
-   "slug_ka":"shavi-kibe-baqnit-betonis-ezoshi","slug_en":"black-steel-stair-landing-concrete-courtyard"},
-
   {"file":"Images/selected/brick-winding-stair-enhanced.jpg","category":"stairs","featured":false,"group":"stair-brick-interior",
    "title_ka":"ხვეული ლითონის კიბე აგურის ინტერიერში","title_en":"Winding steel staircase in a brick interior",
    "desc_ka":"შავი ლითონის ხვეული კიბე ღარებიანი საფეხურებით, ცენტრალური დგარის გარშემო.",
@@ -214,6 +202,18 @@
    "desc_ka":"იგივე ორმარშიანი გარე კიბე ეზოდან, ზედა ტერასების მოაჯირებთან ერთად.",
    "desc_en":"The same two-flight outdoor staircase seen from the courtyard, with the upper terrace railings.",
    "slug_ka":"shavi-gare-kibe-ezoshi","slug_en":"black-outdoor-staircase-courtyard"},
+
+  {"file":"Images/selected/stair-concrete-courtyard-landing.jpg","category":"stairs","featured":false,"group":"outdoor-two-flight-stair",
+   "title_ka":"შავი ლითონის კიბე ბაქნით ბეტონის ეზოში","title_en":"Black steel staircase with a landing in a concrete courtyard",
+   "desc_ka":"ორმარშიანი შავი ლითონის კიბე ბადისებრი საფეხურებით, ბაქნით და ვერტიკალური მოაჯირით.",
+   "desc_en":"Two-flight black steel staircase with mesh treads, a landing and vertical-bar railings.",
+   "slug_ka":"shavi-kibe-baqnit-betonis-ezoshi","slug_en":"black-steel-stair-landing-concrete-courtyard"},
+
+  {"file":"Images/selected/IMG_0487.jpg","category":"stairs","featured":false,"group":"outdoor-two-flight-stair",
+   "title_ka":"გარე ლითონის კიბე","title_en":"Exterior metal stair beside a concrete wall with vertical-bar railing",
+   "desc_ka":"პირდაპირი გარე ლითონის კიბე, რომელიც ბეტონის საყრდენ კედელზეა დამაგრებული.",
+   "desc_en":"Straight exterior metal staircase attached to a concrete retaining wall. The flight and the upper landing have a black railing with vertical balusters.",
+   "slug_ka":"gare-lithonis-kibe-vertikaluri-moajiri","slug_en":"exterior-metal-stair-vertical-railing"},
 
   {"file":"Images/selected/ornamental-railing-1-enhanced.jpg","category":"railings","featured":true,"group":"ornamental-railing",
    "title_ka":"შავი ორნამენტული მოაჯირი რბილი მრუდებით კიბეზე","title_en":"Black ornamental stair railing with flowing curves",
