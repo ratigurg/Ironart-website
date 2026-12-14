@@ -23,13 +23,13 @@
    "desc_en":"Wide black gate with a vertically ribbed surface.",
    "slug_ka":"farto-shavi-chishkari-vertikaluri-gharebit","slug_en":"wide-black-gate-vertical-ribbing"},
 
-  {"file":"Images/selected/IMG_3859.jpg","category":"gates","featured":false,
+  {"file":"Images/selected/IMG_3859.jpg","category":"gates","featured":false,"group":"gate-horizontal-slats",
    "title_ka":"შავი ჭიშკარი ჰორიზონტალური ხაზებით.","title_en":"Black gate with horizontal slats and side door",
    "desc_ka":"ლითონის ჭიშკარი ჰორიზონტალური ხაზებით.",
    "desc_en":"Black metal gate with horizontal slats.",
    "slug_ka":"shavi-chishkari-horizontaluri-lamelebit","slug_en":"black-gate-horizontal-slats-side-door"},
 
-  {"file":"Images/selected/IMG_3862.jpg","category":"gates","featured":false,
+  {"file":"Images/selected/gate-horizontal-slats-enhanced.jpg","category":"gates","featured":false,"group":"gate-horizontal-slats",
    "title_ka":"ჭიშკარი ჰორიზონტალური ხაზებით.","title_en":"gate with horizontal louvre slats, close-up",
    "desc_ka":"მუქი ნაცრისფერი ჭიშკრის ახლო ხედი. ჰორიზონტალური ლამელები ერთმანეთზეა გადაფარებული, ფრთებს შორის ვერტიკალური პროფილია.",
    "desc_en":"Close view of a dark grey gate. The horizontal louvre slats overlap one another.",
@@ -119,7 +119,7 @@
    "desc_en":"Black metal exterior staircase with a railing on the façade",
    "slug_ka":"gare-kibe-mshenebare-shenobaze","slug_en":"exterior-stair-building-under-construction"},
 
-  {"file":"Images/selected/IMG_5846.jpg","category":"stairs","featured":false,
+  {"file":"Images/selected/checker-stair-landing-enhanced.jpg","category":"stairs","featured":false,
    "title_ka":"ლითონის კიბე","title_en":"stair with a railing on both sides",
    "desc_ka":"ლითონის კიბე ღარებიანი საფეხურებით და ორივე მხარეს შავი ვერტიკალური მოაჯირით.",
    "desc_en":"Metal staircase photographed from above, with checker-plate treads and a black vertical-bar railing on both sides. Photographed while work is in progress.",
@@ -155,17 +155,17 @@
    "desc_en":"Close-up of the black steel staircase built on a single central spine.",
    "slug_ka":"kibis-safekhurebi-akhlo-khedi","slug_en":"central-spine-stair-steps-detail"},
 
-  {"file":"Images/selected/IMG_9494.jpg","category":"stairs","featured":false,
-   "title_ka":"ლითონის კიბე და ანტრესოლი","title_en":"Staircase beneath a steel beam framework",
-   "desc_ka":"ლითონის კიბე ინტერიერში.",
-   "desc_en":"Metal staircase in an interior, with a grid of black steel beams overhead.",
-   "slug_ka":"kibe-lithonis-kojebis-chertan","slug_en":"staircase-under-steel-beam-framework"},
-
-  {"file":"Images/selected/horizontal-bar-stair-enhanced.jpg","category":"stairs","featured":false,
+  {"file":"Images/selected/horizontal-bar-stair-enhanced.jpg","category":"stairs","featured":false,"group":"stair-steel-beams",
    "title_ka":"ლითონის კიბე ჰორიზონტალური მოაჯირით ინტერიერში","title_en":"Metal staircase with horizontal-bar railing in an interior",
    "desc_ka":"შავი ლითონის კიბე ხის საფეხურებით და ჰორიზონტალური ღეროებისგან აწყობილი მოაჯირით.",
    "desc_en":"Black metal staircase with open treads and a railing of horizontal bars.",
    "slug_ka":"lithonis-kibe-horizontaluri-moajiri","slug_en":"metal-staircase-horizontal-bar-railing"},
+
+  {"file":"Images/selected/IMG_9494.jpg","category":"stairs","featured":false,"group":"stair-steel-beams",
+   "title_ka":"ლითონის კიბე და ანტრესოლი","title_en":"Staircase beneath a steel beam framework",
+   "desc_ka":"ლითონის კიბე ინტერიერში.",
+   "desc_en":"Metal staircase in an interior, with a grid of black steel beams overhead.",
+   "slug_ka":"kibe-lithonis-kojebis-chertan","slug_en":"staircase-under-steel-beam-framework"},
 
   {"file":"Images/selected/straight-stair-wood-treads.jpg","category":"stairs","featured":false,
    "title_ka":"ლითონის კიბე ხის საფეხურებით და მოაჯირით","title_en":"Steel staircase with wooden treads and a handrail",
@@ -215,19 +215,19 @@
    "desc_en":"The same two-flight outdoor staircase seen from the courtyard, with the upper terrace railings.",
    "slug_ka":"shavi-gare-kibe-ezoshi","slug_en":"black-outdoor-staircase-courtyard"},
 
-  {"file":"Images/selected/IMG_0604.jpg","category":"railings","featured":true,"group":"ornamental-railing",
+  {"file":"Images/selected/ornamental-railing-1-enhanced.jpg","category":"railings","featured":true,"group":"ornamental-railing",
    "title_ka":"შავი ორნამენტული მოაჯირი რბილი მრუდებით კიბეზე","title_en":"Black ornamental stair railing with flowing curves",
    "desc_ka":"კიბის შავი მოაჯირი, რომელიც მცენარისებრი, რბილად მოხრილი ხაზებისგანაა შედგენილი.",
    "desc_en":"Black stair railing composed of soft, plant-like curved lines.",
    "slug_ka":"shavi-ornamenturi-moajiri-mrudebit","slug_en":"black-ornamental-stair-railing-flowing-curves"},
 
-  {"file":"Images/selected/IMG_0605.jpg","category":"railings","featured":false,"group":"ornamental-railing",
+  {"file":"Images/selected/ornamental-railing-2-enhanced.jpg","category":"railings","featured":false,"group":"ornamental-railing",
    "title_ka":"შავი ორნამენტული მოაჯირი რბილი მრუდებით კიბეზე","title_en":"Black ornamental stair railing with flowing curves",
    "desc_ka":"კიბის შავი მოაჯირი, რომელიც მცენარისებრი, რბილად მოხრილი ხაზებისგანაა შედგენილი.",
    "desc_en":"Black stair railing composed of soft, plant-like curved lines.",
    "slug_ka":"moajiris-ornamenti-yvavilis-elementit","slug_en":"railing-ornament-flower-element"},
 
-  {"file":"Images/selected/IMG_0607.jpg","category":"railings","featured":false,"group":"ornamental-railing",
+  {"file":"Images/selected/ornamental-railing-3-enhanced.jpg","category":"railings","featured":false,"group":"ornamental-railing",
    "title_ka":"შავი ორნამენტული მოაჯირი რბილი მრუდებით კიბეზე","title_en":"Black ornamental stair railing with flowing curves",
    "desc_ka":"კიბის შავი მოაჯირი, რომელიც მცენარისებრი, რბილად მოხრილი ხაზებისგანაა შედგენილი.",
    "desc_en":"Black stair railing composed of soft, plant-like curved lines.",
@@ -305,13 +305,13 @@
    "desc_en":"Partition with a door built from a slim black steel frame and clear glass, in an industrial style.",
    "slug_ka":"lithonis-da-minis-tikhari-kari","slug_en":"steel-glass-partition-open-door"},
 
-  {"file":"Images/selected/IMG_0552.jpg","category":"doors","featured":false,
+  {"file":"Images/selected/IMG_0552.jpg","category":"doors","featured":false,"group":"wood-slat-house",
    "title_ka":"ფანჯარა ხის ლამელებიანი ფარებით შავ ჩარჩოში","title_en":"Window with wooden slat shutters in a black frame",
    "desc_ka":"ფანჯარა შავი ლითონის ჩარჩოთი. მას ხის ვერტიკალური ლამელებით აწყობილი ფარები აქვს, რომელთაგან ერთი ღიაა.",
    "desc_en":"Window in a black metal frame with shutters made of vertical wooden slats, one of which is open.",
    "slug_ka":"fanjara-khis-lamelebit","slug_en":"window-black-frame-wooden-slat-shutters"},
 
-  {"file":"Images/selected/wood-slat-steel-door.jpg","category":"doors","featured":false,
+  {"file":"Images/selected/wood-slat-steel-door.jpg","category":"doors","featured":false,"group":"wood-slat-house",
    "title_ka":"ლითონის კარი ხის ლამელებით","title_en":"Steel door clad with wooden slats",
    "desc_ka":"შესასვლელი ლითონის კარი, რომელიც ხის ვერტიკალური ლამელებითაა მოპირკეთებული, ქვის კედელთან.",
    "desc_en":"Entrance steel door faced with vertical wooden slats, next to a stone wall.",

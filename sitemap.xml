@@ -228,14 +228,14 @@
       <image:caption>ცენტრალურ კოჭზე აწყობილი შავი ლითონის კიბე, ახლო ხედი.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
-      <image:title>ლითონის კიბე და ანტრესოლი</image:title>
-      <image:caption>ლითონის კიბე ინტერიერში.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>ლითონის კიბე ჰორიზონტალური მოაჯირით ინტერიერში</image:title>
       <image:caption>შავი ლითონის კიბე ხის საფეხურებით და ჰორიზონტალური ღეროებისგან აწყობილი მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
+      <image:title>ლითონის კიბე და ანტრესოლი</image:title>
+      <image:caption>ლითონის კიბე ინტერიერში.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
@@ -574,14 +574,14 @@
       <image:caption>Close-up of the black steel staircase built on a single central spine.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
-      <image:title>Staircase beneath a steel beam framework</image:title>
-      <image:caption>Metal staircase in an interior, with a grid of black steel beams overhead.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>Metal staircase with horizontal-bar railing in an interior</image:title>
       <image:caption>Black metal staircase with open treads and a railing of horizontal bars.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
+      <image:title>Staircase beneath a steel beam framework</image:title>
+      <image:caption>Metal staircase in an interior, with a grid of black steel beams overhead.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
@@ -926,14 +926,14 @@
       <image:caption>ცენტრალურ კოჭზე აწყობილი შავი ლითონის კიბე, ახლო ხედი.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
-      <image:title>ლითონის კიბე და ანტრესოლი</image:title>
-      <image:caption>ლითონის კიბე ინტერიერში.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>ლითონის კიბე ჰორიზონტალური მოაჯირით ინტერიერში</image:title>
       <image:caption>შავი ლითონის კიბე ხის საფეხურებით და ჰორიზონტალური ღეროებისგან აწყობილი მოაჯირით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
+      <image:title>ლითონის კიბე და ანტრესოლი</image:title>
+      <image:caption>ლითონის კიბე ინტერიერში.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
@@ -1320,14 +1320,14 @@
       <image:caption>Close-up of the black steel staircase built on a single central spine.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
-      <image:title>Staircase beneath a steel beam framework</image:title>
-      <image:caption>Metal staircase in an interior, with a grid of black steel beams overhead.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>Metal staircase with horizontal-bar railing in an interior</image:title>
       <image:caption>Black metal staircase with open treads and a railing of horizontal bars.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
+      <image:title>Staircase beneath a steel beam framework</image:title>
+      <image:caption>Metal staircase in an interior, with a grid of black steel beams overhead.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ironart.ge/img/ironart-steel-staircase-wooden-treads-handrail.jpg</image:loc>
@@ -1859,17 +1859,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/staircase-under-steel-beam-framework/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
-      <image:title>ლითონის კიბე და ანტრესოლი</image:title>
-      <image:caption>ლითონის კიბე ინტერიერში.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ironart.ge/photo/lithonis-kibe-horizontaluri-moajiri/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-kibe-horizontaluri-moajiri/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/metal-staircase-horizontal-bar-railing/"/>
@@ -1878,6 +1867,17 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>ლითონის კიბე ჰორიზონტალური მოაჯირით ინტერიერში</image:title>
       <image:caption>შავი ლითონის კიბე ხის საფეხურებით და ჰორიზონტალური ღეროებისგან აწყობილი მოაჯირით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/staircase-under-steel-beam-framework/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
+      <image:title>ლითონის კიბე და ანტრესოლი</image:title>
+      <image:caption>ლითონის კიბე ინტერიერში.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2607,17 +2607,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ironart.ge/en/photo/staircase-under-steel-beam-framework/</loc>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/staircase-under-steel-beam-framework/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
-    <image:image>
-      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
-      <image:title>Staircase beneath a steel beam framework</image:title>
-      <image:caption>Metal staircase in an interior, with a grid of black steel beams overhead.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ironart.ge/en/photo/metal-staircase-horizontal-bar-railing/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/lithonis-kibe-horizontaluri-moajiri/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/metal-staircase-horizontal-bar-railing/"/>
@@ -2626,6 +2615,17 @@
       <image:loc>https://ironart.ge/img/ironart-metal-staircase-horizontal-bar-railing.jpg</image:loc>
       <image:title>Metal staircase with horizontal-bar railing in an interior</image:title>
       <image:caption>Black metal staircase with open treads and a railing of horizontal bars.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/staircase-under-steel-beam-framework/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/staircase-under-steel-beam-framework/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/kibe-lithonis-kojebis-chertan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-staircase-under-steel-beam-framework.jpg</image:loc>
+      <image:title>Staircase beneath a steel beam framework</image:title>
+      <image:caption>Metal staircase in an interior, with a grid of black steel beams overhead.</image:caption>
     </image:image>
   </url>
   <url>

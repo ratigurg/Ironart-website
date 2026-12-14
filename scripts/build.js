@@ -384,9 +384,11 @@ function buildPhoto(lang, p) {
   const wn = chain.length;
   const prev = chain[(wi - 1 + wn) % wn];
   const next = chain[(wi + 1) % wn];
-  // arrows on the image: through this work's photos when it has several, otherwise to the previous / next work
-  const iprev = sib.length > 1 ? sib[(si - 1 + sib.length) % sib.length] : prev;
-  const inext = sib.length > 1 ? sib[(si + 1) % sib.length] : next;
+  // arrows on the image: one continuous run through every photo of every work (a work's photos, then the next work's)
+  const run = chain.flatMap(w => siblingsOf(w));
+  const ri = run.indexOf(p);
+  const iprev = run[(ri - 1 + run.length) % run.length];
+  const inext = run[(ri + 1) % run.length];
   const lbl = (word, q) => esc(q.category === p.category ? word : `${word} · ${catName(lang, catById[q.category])}`);
   const catWorks = worksOnly(byCat[c.id]);
   const ci = catWorks.indexOf(work);

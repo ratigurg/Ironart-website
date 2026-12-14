@@ -30,10 +30,10 @@
   "th": 750
  },
  "anthracite-gate-horizontal-louvre-slats": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
  },
  "dark-brown-metal-gate-panels": {
   "w": 1600,
@@ -120,10 +120,10 @@
   "th": 750
  },
  "stair-top-view-double-railing": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1280,
+  "h": 1600,
   "tw": 600,
-  "th": 750
+  "th": 751
  },
  "metal-stair-viewed-from-below": {
   "w": 1200,
@@ -155,17 +155,17 @@
   "tw": 600,
   "th": 750
  },
- "staircase-under-steel-beam-framework": {
-  "w": 1200,
-  "h": 1500,
-  "tw": 600,
-  "th": 750
- },
  "metal-staircase-horizontal-bar-railing": {
   "w": 1600,
   "h": 1200,
   "tw": 600,
   "th": 450
+ },
+ "staircase-under-steel-beam-framework": {
+  "w": 1200,
+  "h": 1500,
+  "tw": 600,
+  "th": 750
  },
  "steel-staircase-wooden-treads-handrail": {
   "w": 1200,
@@ -216,22 +216,22 @@
   "th": 800
  },
  "black-ornamental-stair-railing-flowing-curves": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
  },
  "railing-ornament-flower-element": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
  },
  "stair-railing-fan-pattern-scrolls": {
-  "w": 1200,
-  "h": 1500,
+  "w": 1600,
+  "h": 1200,
   "tw": 600,
-  "th": 750
+  "th": 450
  },
  "curved-railing-vertical-balusters": {
   "w": 1200,

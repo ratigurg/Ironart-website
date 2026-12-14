@@ -24,8 +24,15 @@
       if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
       var t = e.target && e.target.tagName;
       if (t === 'INPUT' || t === 'TEXTAREA' || t === 'SELECT') return;
-      if (e.key === 'ArrowLeft') { window.location.href = prevLink.href; }
-      else if (e.key === 'ArrowRight') { window.location.href = nextLink.href; }
+      if (e.key === 'ArrowLeft') { location.replace(prevLink.href); }
+      else if (e.key === 'ArrowRight') { location.replace(nextLink.href); }
+    });
+
+    // stepping between photos replaces the history entry, so Back leaves the photo viewer in one press
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('.pnav, .pstrip a, .pager a');
+      if (!a || e.defaultPrevented || e.button || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault(); location.replace(a.href);
     });
 
     // swipe on the photo: left -> next, right -> previous (only clear horizontal swipes; vertical scrolling is untouched)
@@ -40,7 +47,7 @@
         if (!tracking) return; tracking = false;
         var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
         if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5 || Date.now() - st > 800) return;
-        window.location.href = (dx < 0 ? nextLink : prevLink).href;
+        location.replace((dx < 0 ? nextLink : prevLink).href);
       }, { passive: true });
     }
   }

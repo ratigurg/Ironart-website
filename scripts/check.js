@@ -123,10 +123,11 @@ for (const l of rd) {
   if (fs.existsSync(fp(from)) && fs.statSync(fp(from)).isFile()) { bad++; console.log(`  redirect source still exists as a page: ${from}`); }
   if (code !== '301') { bad++; console.log(`  redirect is not 301: ${l}`); }
 }
-// photo pages: a work with several photos has a strip of them and its arrows step through that strip;
-// a single-photo work's arrows point to the same pages as the pager below it
+// photo pages: the image arrows run through every photo once in a closed loop (real work, and 3D on its own),
+// stepping through a work's photos in strip order; a work's last photo leads on to the next work, like the pager
 const stripOf = (u, h) => { const m = h.match(/<nav class="pstrip"[\s\S]*?<\/nav>/); return m ? [...m[0].matchAll(/<a href="([^"]+)"/g)].map(x => new URL(x[1], u).href) : null; };
 const reached = new Set();
+const arrows = {};
 for (const u of Object.keys(byUrl).filter(u => /\/photo\/[^/]+\/$/.test(u))) {
   const h = fs.readFileSync(byUrl[u], 'utf8');
   const ov = (re) => (h.match(re) || [])[1];
@@ -134,10 +135,22 @@ for (const u of Object.keys(byUrl).filter(u => /\/photo\/[^/]+\/$/.test(u))) {
   const pp = ov(/<a href="([^"]+)" rel="prev"/), np = ov(/<a class="nx" href="([^"]+)" rel="next"/);
   const strip = stripOf(u, h);
   reached.add(u);
+  if (!pn || !nn) { bad++; console.log(`  photo arrows missing on ${u}`); continue; }
+  arrows[u] = { p: new URL(pn, u).href, n: new URL(nn, u).href };
   if (strip) {
     strip.forEach(x => reached.add(x));
-    if (!strip.includes(u) || !pn || !nn || !strip.includes(new URL(pn, u).href) || !strip.includes(new URL(nn, u).href)) { bad++; console.log(`  photo arrows leave the work's photos on ${u}`); }
-  } else if (!pn || !nn || pn !== pp || nn !== np) { bad++; console.log(`  photo arrows differ from pager on ${u}`); }
+    const k = strip.indexOf(u);
+    if (k < strip.length - 1 && arrows[u].n !== strip[k + 1]) { bad++; console.log(`  photo arrow skips the work's next photo on ${u}`); }
+  }
+  if ((!strip || strip[strip.length - 1] === u) && nn !== np) { bad++; console.log(`  last photo of a work does not lead on to the next work on ${u}`); }
+}
+{
+  const seen = new Set();
+  for (const start of Object.keys(arrows)) {
+    if (seen.has(start)) continue;
+    let u = start, guard = 0;
+    do { seen.add(u); const n = arrows[u].n; if (!arrows[n] || arrows[n].p !== u) { bad++; console.log(`  photo arrows not reciprocal at ${u}`); break; } u = n; } while (u !== start && ++guard < 10000);
+  }
 }
 // photo pager: following rel="next" on the ka pages goes round closed loops of works (each work once);
 // every photo page is reachable from its work's strip
