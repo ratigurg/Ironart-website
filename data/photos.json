@@ -193,8 +193,8 @@
 
   {"file":"Images/selected/plate-stair-10mm-side.jpg","category":"stairs","featured":false,"group":"plate-stair-10mm",
    "title_ka":"კიბე 10 მმ ფოლადის ფურცლისგან","title_en":"Staircase made of 10 mm steel plate",
-   "desc_ka":"გარე კიბე მასიური 10 მმ ფოლადის ფურცლისგან: მოხრილი საფეხურები და ფურცლის კოსოურები, ერთიანი მონოლითური ფორმით.",
-   "desc_en":"Exterior staircase made of solid 10 mm steel plate: folded treads and plate stringers forming one monolithic piece.",
+   "desc_ka":"გარე კიბე მასიური 10 მმ ფოლადის ფურცლისგან: საფეხურები და კოსოურები ფოლადის ფურცლისაა.",
+   "desc_en":"Exterior staircase made of solid 10 mm steel plate, treads and stringers alike.",
    "slug_ka":"kibe-10mm-poladis-purtslisgan","slug_en":"staircase-10mm-steel-plate"},
 
   {"file":"Images/selected/plate-stair-10mm-front.jpg","category":"stairs","featured":false,"group":"plate-stair-10mm",
@@ -205,8 +205,8 @@
 
   {"file":"Images/selected/plate-stair-10mm-top.jpg","category":"stairs","featured":false,"group":"plate-stair-10mm",
    "title_ka":"10 მმ ფოლადის კიბე ზემოდან","title_en":"10 mm steel plate staircase from above",
-   "desc_ka":"იგივე კიბე ზემოდან: ჩანს 10 მმ ფოლადის ფურცლისგან მოხრილი საფეხურები.",
-   "desc_en":"The same staircase from above, showing the treads folded from 10 mm steel plate.",
+   "desc_ka":"იგივე კიბე ზემოდან: 10 მმ ფოლადის ფურცლის საფეხურები.",
+   "desc_en":"The same staircase from above, with treads of 10 mm steel plate.",
    "slug_ka":"10mm-poladis-kibe-zemodan","slug_en":"10mm-steel-plate-staircase-from-above"},
 
   {"file":"Images/selected/IMG_9982.jpg","category":"stairs","featured":false,"group":"outdoor-two-flight-stair",
