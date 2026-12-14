@@ -53,6 +53,12 @@
   "tw": 600,
   "th": 750
  },
+ "black-metal-fence-from-street": {
+  "w": 1600,
+  "h": 1200,
+  "tw": 600,
+  "th": 450
+ },
  "curved-white-stair-wooden-treads": {
   "w": 1200,
   "h": 1500,

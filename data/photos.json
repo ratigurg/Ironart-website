@@ -53,6 +53,12 @@
    "desc_en":"Smooth black metal fence, finished with clear varnish.",
    "slug_ka":"shavi-ghobe-kedlis-ganatebit-saghamo","slug_en":"black-fence-wall-lights-dusk"},
 
+  {"file":"Images/selected/fence-panels-street.jpg","category":"gates","featured":false,"group":"fence",
+   "title_ka":"შავი ლითონის ღობე ქუჩიდან","title_en":"Black metal fence from the street",
+   "desc_ka":"შავი ლითონის ღობის სექციები ბეტონის კედლის მონაკვეთებს შორის, ქუჩის მხრიდან.",
+   "desc_en":"Black metal fence sections between concrete wall segments, seen from the street.",
+   "slug_ka":"shavi-lithonis-ghobe-quchidan","slug_en":"black-metal-fence-from-street"},
+
   {"file":"Images/selected/IMG_0874.jpg","category":"stairs","featured":false,"group":"white-railing",
    "title_ka":"თეთრი ლითონის მოაჯირი","title_en":"White metal railing",
    "desc_ka":"მასიური 8მმ ლითონის მოაჯირი",

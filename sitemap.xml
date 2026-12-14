@@ -143,6 +143,11 @@
       <image:caption>გლუვი შავი ლითონის ღობე. დამუშავებულია გამჭვირვალე ლაქით.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-fence-from-street.jpg</image:loc>
+      <image:title>შავი ლითონის ღობე ქუჩიდან</image:title>
+      <image:caption>შავი ლითონის ღობის სექციები ბეტონის კედლის მონაკვეთებს შორის, ქუჩის მხრიდან.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-curved-white-stair-wooden-treads.jpg</image:loc>
       <image:title>თეთრი ლითონის მოაჯირი</image:title>
       <image:caption>მასიური 8მმ ლითონის მოაჯირი</image:caption>
@@ -504,6 +509,11 @@
       <image:caption>Smooth black metal fence, finished with clear varnish.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-fence-from-street.jpg</image:loc>
+      <image:title>Black metal fence from the street</image:title>
+      <image:caption>Black metal fence sections between concrete wall segments, seen from the street.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://ironart.ge/img/ironart-curved-white-stair-wooden-treads.jpg</image:loc>
       <image:title>White metal railing</image:title>
       <image:caption>Solid 8 mm metal railing.</image:caption>
@@ -863,6 +873,11 @@
       <image:loc>https://ironart.ge/img/ironart-black-fence-wall-lights-dusk.jpg</image:loc>
       <image:title>შავი ლითონის ღობე</image:title>
       <image:caption>გლუვი შავი ლითონის ღობე. დამუშავებულია გამჭვირვალე ლაქით.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-fence-from-street.jpg</image:loc>
+      <image:title>შავი ლითონის ღობე ქუჩიდან</image:title>
+      <image:caption>შავი ლითონის ღობის სექციები ბეტონის კედლის მონაკვეთებს შორის, ქუჩის მხრიდან.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1272,6 +1287,11 @@
       <image:loc>https://ironart.ge/img/ironart-black-fence-wall-lights-dusk.jpg</image:loc>
       <image:title>Black metal fence</image:title>
       <image:caption>Smooth black metal fence, finished with clear varnish.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-fence-from-street.jpg</image:loc>
+      <image:title>Black metal fence from the street</image:title>
+      <image:caption>Black metal fence sections between concrete wall segments, seen from the street.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1729,6 +1749,17 @@
       <image:loc>https://ironart.ge/img/ironart-black-fence-wall-lights-dusk.jpg</image:loc>
       <image:title>შავი ლითონის ღობე</image:title>
       <image:caption>გლუვი შავი ლითონის ღობე. დამუშავებულია გამჭვირვალე ლაქით.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/photo/shavi-lithonis-ghobe-quchidan/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-lithonis-ghobe-quchidan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-metal-fence-from-street/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-lithonis-ghobe-quchidan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-fence-from-street.jpg</image:loc>
+      <image:title>შავი ლითონის ღობე ქუჩიდან</image:title>
+      <image:caption>შავი ლითონის ღობის სექციები ბეტონის კედლის მონაკვეთებს შორის, ქუჩის მხრიდან.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2510,6 +2541,17 @@
       <image:loc>https://ironart.ge/img/ironart-black-fence-wall-lights-dusk.jpg</image:loc>
       <image:title>Black metal fence</image:title>
       <image:caption>Smooth black metal fence, finished with clear varnish.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/photo/black-metal-fence-from-street/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/photo/shavi-lithonis-ghobe-quchidan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/photo/black-metal-fence-from-street/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/photo/shavi-lithonis-ghobe-quchidan/"/>
+    <image:image>
+      <image:loc>https://ironart.ge/img/ironart-black-metal-fence-from-street.jpg</image:loc>
+      <image:title>Black metal fence from the street</image:title>
+      <image:caption>Black metal fence sections between concrete wall segments, seen from the street.</image:caption>
     </image:image>
   </url>
   <url>
