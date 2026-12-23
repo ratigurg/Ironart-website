@@ -311,12 +311,17 @@ const faqLd = faq => ({ '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '
 const contactLine = lang => lang === 'ka'
   ? `დაგვირეკეთ ან მოგვწერეთ <a href="${site.whatsapp}" target="_blank" rel="noopener">WhatsApp-ზე</a>: <a href="tel:${site.phone}">${esc(site.phoneDisplay)}</a>`
   : `Call us or message us on <a href="${site.whatsapp}" target="_blank" rel="noopener">WhatsApp</a>: <a href="tel:${site.phone}">+995 ${esc(site.phoneDisplay)}</a>`;
-const catText = (lang, text) => `<div class="cattext">${text.map(t => `<p>${esc(t)}</p>`).join('')}<p class="catcontact">${contactLine(lang)}</p></div>`;
+// A paragraph may link to another category page: [anchor text](cat:<category id>). The link follows the page's language.
+const inlineLinks = (lang, dir, html) => html.replace(/\[([^\]]+)\]\(cat:([\w-]+)\)/g, (m, label, id) => {
+  if (!catById[id]) throw new Error(`categories.json: link to unknown category "${id}"`);
+  return `<a href="${href(dir, dirs.cat(lang, catById[id]))}">${label}</a>`;
+});
+const catText = (lang, dir, text) => `<div class="cattext">${text.map(t => `<p>${inlineLinks(lang, dir, esc(t))}</p>`).join('')}<p class="catcontact">${contactLine(lang)}</p></div>`;
 
 function listingMain(lang, dir, { h1, intro, activeId, list, trail, text }) {
   const s = STR[lang];
   const head = text
-    ? `<div class="ghead cathead"><h1 class="h2">${esc(h1)}</h1>${catText(lang, text)}</div>`
+    ? `<div class="ghead cathead"><h1 class="h2">${esc(h1)}</h1>${catText(lang, dir, text)}</div>`
     : `<div class="ghead">
       <div><h1 class="h2">${esc(h1)}</h1></div>
       <p class="intro">${esc(intro)}</p>
@@ -324,8 +329,7 @@ function listingMain(lang, dir, { h1, intro, activeId, list, trail, text }) {
   return `${crumbs(lang, dir, trail)}
   <section class="gallery inner">
     ${head}
-    ${filters(lang, dir, activeId)}
-    ${grid(lang, dir, list)}
+    ${filters(lang, dir, activeId)}${list.length ? `\n    ${grid(lang, dir, list)}` : ''}
   </section>
 ${ctaSection(lang)}`;
 }
@@ -338,7 +342,7 @@ const itemList = (lang, list) => ({
 const collectionLd = (lang, dir, name, description, list) => ({
   '@type': 'CollectionPage', name, description, url: absUrl(dir), inLanguage: lang,
   isPartOf: { '@type': 'WebSite', name: site.name, url: SITE + '/' },
-  mainEntity: itemList(lang, list),
+  ...(list.length ? { mainEntity: itemList(lang, list) } : {}),
 });
 
 function buildWork(lang) {
@@ -352,6 +356,8 @@ function buildWork(lang) {
     og: ogOf(featured[0], lang), ld: [collectionLd(lang, dir, s.workH1, trunc(s.workIntro), realWorkPhotos), crumbLd(trail)] }));
 }
 
+// <title> / meta description come from the category's title_* / description_* (hand-written, used exactly as written);
+// a category without them gets "<name> | <brand>" and its intro_*, shortened. A category with no photos yet shows only its text.
 function buildCategory(lang, c) {
   const dir = dirs.cat(lang, c);
   const s = STR[lang];
@@ -360,10 +366,13 @@ function buildCategory(lang, c) {
   const trail = [[s.crumbHome, dirs.home(lang)], [s.crumbWork, dirs.work(lang)], [catName(lang, c), dir]];
   const text = lang === 'ka' ? c.text_ka : c.text_en;
   const h1 = (lang === 'ka' ? c.text_h_ka : c.text_h_en) || catName(lang, c);
-  const main = listingMain(lang, dir, { h1, intro, activeId: c.id, list: byCat[c.id], trail, text });
-  const brand = s.brand;
-  write(dir, page({ lang, dir, altDirs, title: `${catName(lang, c)} | ${brand}`, description: trunc(intro), main,
-    og: ogOf(byCat[c.id][0], lang), ld: [collectionLd(lang, dir, catName(lang, c), trunc(intro), byCat[c.id]), crumbLd(trail)] }));
+  const title = (lang === 'ka' ? c.title_ka : c.title_en) || `${catName(lang, c)} | ${s.brand}`;
+  const description = (lang === 'ka' ? c.description_ka : c.description_en) || (intro ? trunc(intro) : '');
+  if (!description) throw new Error(`categories.json: "${c.id}" needs description_${lang} (or intro_${lang})`);
+  const list = byCat[c.id];
+  const main = listingMain(lang, dir, { h1, intro, activeId: c.id, list, trail, text });
+  write(dir, page({ lang, dir, altDirs, title, description, main,
+    og: ogOf(list[0] || featured[0], lang), ld: [collectionLd(lang, dir, catName(lang, c), description, list), crumbLd(trail)] }));
 }
 
 function buildPhoto(lang, p) {
@@ -477,12 +486,12 @@ function buildSitemap() {
     <loc>${absUrl(e.dir)}</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="${absUrl(e.alts.ka)}"/>
     <xhtml:link rel="alternate" hreflang="en" href="${absUrl(e.alts.en)}"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="${absUrl(e.alts.ka)}"/>
-${e.images.map(i => `    <image:image>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${absUrl(e.alts.ka)}"/>${e.images.map(i => `
+    <image:image>
       <image:loc>${xml(i.loc)}</image:loc>
       <image:title>${xml(i.title)}</image:title>
       <image:caption>${xml(i.caption)}</image:caption>
-    </image:image>`).join('\n')}
+    </image:image>`).join('')}
   </url>`).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">

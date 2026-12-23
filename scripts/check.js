@@ -31,6 +31,7 @@ for (const f of pages) {
   }
   const h1 = (html.match(/<h1[\s>]/g) || []).length;
   if (h1 !== 1) fail(f, `${h1} <h1> elements`);
+  if (/<div class="grid">\s*<\/div>/.test(html)) fail(f, 'empty photo grid (a category without photos must show only its text)');
   if (!/<title>[^<]+<\/title>/.test(html)) fail(f, 'no <title>');
   if (!/<meta name="description" content="[^"]{20,}">/.test(html)) fail(f, 'no meta description');
   if (/\{\{|data-i18n/.test(html)) fail(f, 'unresolved template/i18n marker');
@@ -83,7 +84,8 @@ for (const f of pages) {
   if (og && !fs.existsSync(path.join(ROOT, og.replace(SITE + '/', '')))) fail(f, `og:image file missing ${og}`);
   const desc = attr(html, /<meta name="description" content="([^"]*)"/) || '';
   const plain = desc.replace(/&amp;/g, '&');
-  if (plain.length > 155) fail(f, `description is ${plain.length} chars (max 155)`);
+  // 160: the hand-written category descriptions (data/categories.json description_*) run up to 157 characters
+  if (plain.length > 160) fail(f, `description is ${plain.length} chars (max 160)`);
   (seen.desc[desc] = seen.desc[desc] || []).push(d || '/');
   const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
   if (!lds.length) fail(f, 'no JSON-LD');

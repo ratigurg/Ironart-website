@@ -1198,6 +1198,24 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ironart.ge/namushevrebi/litonis-tikhrebi/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/litonis-tikhrebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/metal-partitions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/litonis-tikhrebi/"/>
+  </url>
+  <url>
+    <loc>https://ironart.ge/namushevrebi/navesebi/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/navesebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/canopies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/navesebi/"/>
+  </url>
+  <url>
+    <loc>https://ironart.ge/namushevrebi/gisosebi/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/gisosebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/window-grilles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/gisosebi/"/>
+  </url>
+  <url>
     <loc>https://ironart.ge/namushevrebi/3d-vizualizatsiebi/</loc>
     <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/3d-vizualizatsiebi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/3d-visualisations/"/>
@@ -1610,6 +1628,24 @@
       <image:title>Two-leaf steel fireplace doors with an arched pattern</image:title>
       <image:caption>Two-leaf black steel fireplace doors with a gothic-arch pattern and mesh, in a granite surround.</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/work/metal-partitions/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/litonis-tikhrebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/metal-partitions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/litonis-tikhrebi/"/>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/work/canopies/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/navesebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/canopies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/navesebi/"/>
+  </url>
+  <url>
+    <loc>https://ironart.ge/en/work/window-grilles/</loc>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ironart.ge/namushevrebi/gisosebi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ironart.ge/en/work/window-grilles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ironart.ge/namushevrebi/gisosebi/"/>
   </url>
   <url>
     <loc>https://ironart.ge/en/work/3d-visualisations/</loc>
